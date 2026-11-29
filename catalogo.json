@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T20:50:22.021Z",
-  "count": 5686,
+  "generated_at": "2026-11-29T01:57:05.238Z",
+  "count": 5685,
   "productos": [
     {
       "sku": "104105",
@@ -15609,24 +15609,6 @@
       "activo": true
     },
     {
-      "sku": "1003587",
-      "nombre": "EMPAQUE CULATA-CILINDRO  CG150",
-      "marca": "MEK",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 1
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1003587.png",
-      "imagen_size": 36740,
-      "activo": true
-    },
-    {
       "sku": "RMEMP-D14-2",
       "nombre": "EMPAQUE DE CARTER MK1",
       "marca": "KATANA",
@@ -21684,7 +21666,7 @@
       "precios": {
         "publico": 10
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -24546,7 +24528,7 @@
       "precios": {
         "publico": 22
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",

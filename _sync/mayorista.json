@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T20:50:22.028Z",
+  "generated_at": "2026-11-29T01:57:05.242Z",
   "note": "Precios mayoristas. Archivo INTERNO del sync. Servido SOLO por /api/catalogo/mayorista tras validar sesión. Bloqueado al público directo por functions/_sync/[[path]].js.",
-  "count": 2181,
+  "count": 2180,
   "precios": {
     "20705": {
       "taller": 16,
@@ -946,10 +946,6 @@
     "1003586": {
       "taller": 1,
       "distribuidor": 1
-    },
-    "1003587": {
-      "taller": 0.75,
-      "distribuidor": 0.75
     },
     "1003616": {
       "taller": 9.25,
