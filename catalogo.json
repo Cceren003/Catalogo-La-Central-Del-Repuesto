@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T21:13:40.934Z",
-  "count": 5685,
+  "generated_at": "2026-12-01T03:43:32.993Z",
+  "count": 5671,
   "productos": [
     {
       "sku": "104105",
@@ -48,7 +48,7 @@
       "precios": {
         "publico": 13
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -504,24 +504,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1001034.jpg",
       "imagen_size": 120293,
-      "activo": true
-    },
-    {
-      "sku": "1001605",
-      "nombre": "ARNES COMPLETO MG125-7-CG125-MG150-7S-FT125",
-      "marca": "MEK",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 15.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1001605.png",
-      "imagen_size": 1147923,
       "activo": true
     },
     {
@@ -1983,24 +1965,6 @@
       "activo": true
     },
     {
-      "sku": "TS12N7-4A",
-      "nombre": "BATERIA DE GEL 12N7-4A TECNOSTAR",
-      "marca": "TECNOSTAR",
-      "categoria": "BATERIAS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 28
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "TS12N7A-3A",
       "nombre": "BATERIA DE GEL 12N7A-3A TECNOSTAR",
       "marca": "TECNOSTAR",
@@ -2100,7 +2064,7 @@
       "precios": {
         "publico": 26
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -4224,7 +4188,7 @@
       "precios": {
         "publico": 6
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -6347,24 +6311,6 @@
       "empaque": "1*1",
       "precios": {
         "publico": 14
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "741540100119",
-      "nombre": "CADENA TIEMPO GN 25H98 VINI FIRE150 (FL)",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 5.5
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -11253,24 +11199,6 @@
       "activo": true
     },
     {
-      "sku": "1006531",
-      "nombre": "CDI MEK PRO CORRIENTE DIRECTA CUADRADO ELECTRONICO",
-      "marca": "MEK",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 12
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "1006457",
       "nombre": "CDI MEK PRO ELECTRONICO DC REDONDO",
       "marca": "MEK",
@@ -11280,7 +11208,7 @@
       "precios": {
         "publico": 14
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -11901,24 +11829,6 @@
       "activo": true
     },
     {
-      "sku": "741540100526",
-      "nombre": "CIGUEÑAL NXR150 BROS/HUNK/ INVICTA150 VINI",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 129.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540100526.png",
-      "imagen_size": 80618,
-      "activo": true
-    },
-    {
       "sku": "741540189407",
       "nombre": "CIGUEÑAL SPITZER 150/ FIRE NEW 125 PIN13 SIN CONTRAPESA VINI(FL)",
       "marca": "VINI",
@@ -12387,24 +12297,6 @@
       "activo": true
     },
     {
-      "sku": "741540189054",
-      "nombre": "CILINDRO COMPLETO HERO HUNK 150 VINI(FL)",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 95
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189054.png",
-      "imagen_size": 79560,
-      "activo": true
-    },
-    {
       "sku": "741540139051",
       "nombre": "CILINDRO COMPLETO HONDA XR250 TORNADO",
       "marca": "VINI",
@@ -12708,24 +12600,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100542.png",
       "imagen_size": 100887,
-      "activo": true
-    },
-    {
-      "sku": "741540190536",
-      "nombre": "CILINDRO COMPLETO XR190L VINI",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 107.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540190536.png",
-      "imagen_size": 130685,
       "activo": true
     },
     {
@@ -16041,24 +15915,6 @@
       "activo": true
     },
     {
-      "sku": "741540190957",
-      "nombre": "ESPEJO SET SMX150-200 / YARA200 RH",
-      "marca": "VINI",
-      "categoria": "ESPEJOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 8
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540190957.png",
-      "imagen_size": 69421,
-      "activo": true
-    },
-    {
       "sku": "741540190253",
       "nombre": "ESPEJO SET XR 150L-190L",
       "marca": "VINI",
@@ -17787,24 +17643,6 @@
       "activo": true
     },
     {
-      "sku": "1003329",
-      "nombre": "FILTRO COMBUSTIBLE UNIVERSAL",
-      "marca": "MEK",
-      "categoria": "FILTROS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 1.25
-      },
-      "stock_status": "in_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1003329.png",
-      "imagen_size": 37516,
-      "activo": true
-    },
-    {
       "sku": "741540188617",
       "nombre": "FILTRO GASOLINA CON ROSCA UNIVERSAL VINI (RC)",
       "marca": "VINI",
@@ -18954,24 +18792,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189817.png",
       "imagen_size": 79717,
-      "activo": true
-    },
-    {
-      "sku": "741540189819",
-      "nombre": "HERRAMIENTA CUBO BOMBA DISCOVER100",
-      "marca": "VINI",
-      "categoria": "HERRAMIENTA",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 11
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189819.png",
-      "imagen_size": 80109,
       "activo": true
     },
     {
@@ -22539,24 +22359,6 @@
       "activo": true
     },
     {
-      "sku": "1003661",
-      "nombre": "KIT EMPAQUE GN125",
-      "marca": "MEK",
-      "categoria": "REPUESTOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 9
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1003661.png",
-      "imagen_size": 40378,
-      "activo": true
-    },
-    {
       "sku": "741540188367",
       "nombre": "KIT EMPAQUE GY125 VINI(FL)",
       "marca": "VINI",
@@ -23274,24 +23076,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540188017.png",
       "imagen_size": 123061,
-      "activo": true
-    },
-    {
-      "sku": "741540100820",
-      "nombre": "KIT MEDIO SL150-SPITZER200-SMX200-FXR200 VINI(RC)",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540100820.png",
-      "imagen_size": 76463,
       "activo": true
     },
     {
@@ -25059,6 +24843,24 @@
       "activo": true
     },
     {
+      "sku": "741540188206",
+      "nombre": "KIT VALVULA XR150L / DAYUN-SHADOW-HUNK (150)",
+      "marca": "VINI",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 15
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540188206.png",
+      "imagen_size": 44689,
+      "activo": true
+    },
+    {
       "sku": "741540190265",
       "nombre": "KIT VALVULA XR190L VINI",
       "marca": "VINI",
@@ -25704,24 +25506,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/LA1A-3705-22.png",
       "imagen_size": 96217,
-      "activo": true
-    },
-    {
-      "sku": "LA1A-0701-22",
-      "nombre": "LLANTA AXUS 90-90-17 LISA AX4418 6PR TL TUBULAR",
-      "marca": "AXUS",
-      "categoria": "LLANTAS Y TUBOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 36.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/LA1A-0701-22.png",
-      "imagen_size": 83896,
       "activo": true
     },
     {
@@ -29874,7 +29658,7 @@
       "precios": {
         "publico": 11
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -34599,24 +34383,6 @@
       "activo": true
     },
     {
-      "sku": "741540100798",
-      "nombre": "RETENEDOR BARRA 37X50X11 INDIVIDUAL VINI(RC)",
-      "marca": "VINI",
-      "categoria": "SELLO BARRA",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 4
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540100798.jpg",
-      "imagen_size": 7387,
-      "activo": true
-    },
-    {
       "sku": "FOS016",
       "nombre": "RETENEDOR BARRA 41X53.5X11",
       "marca": "NRP",
@@ -37224,24 +36990,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540191212.png",
       "imagen_size": 105243,
-      "activo": true
-    },
-    {
-      "sku": "741540162606",
-      "nombre": "SWITCH LH LUCES CGL125",
-      "marca": "VINI",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 16
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540162606.png",
-      "imagen_size": 89713,
       "activo": true
     },
     {
