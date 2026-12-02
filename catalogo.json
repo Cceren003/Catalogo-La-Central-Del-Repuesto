@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T03:43:32.993Z",
-  "count": 5671,
+  "generated_at": "2026-12-02T11:42:11.374Z",
+  "count": 5692,
   "productos": [
     {
       "sku": "104105",
@@ -29,24 +29,6 @@
       "empaque": "1*1",
       "precios": {
         "publico": 12
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "LM120202",
-      "nombre": "ACEITE BAJAJ 20W50 1.2 LITROS",
-      "marca": "BAJAJ",
-      "categoria": "ACEITES",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 13
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -615,6 +597,24 @@
       "activo": true
     },
     {
+      "sku": "741540100406",
+      "nombre": "ARO 1.60*19",
+      "marca": "VINI",
+      "categoria": "MISELANEA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 36.75
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540100406.png",
+      "imagen_size": 82723,
+      "activo": true
+    },
+    {
       "sku": "741540190832",
       "nombre": "ARO 1.85X19 NEGRO VINI",
       "marca": "VINI",
@@ -882,24 +882,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1003265.png",
       "imagen_size": 46365,
-      "activo": true
-    },
-    {
-      "sku": "6202-2RS",
-      "nombre": "BALERO 6202 KOYO",
-      "marca": "KOYO",
-      "categoria": "BALEROS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
       "activo": true
     },
     {
@@ -1236,7 +1218,7 @@
       "precios": {
         "publico": 10
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -1893,6 +1875,24 @@
       "activo": true
     },
     {
+      "sku": "741540191154",
+      "nombre": "BASE CATARINA FZ16 VINI",
+      "marca": "VINI",
+      "categoria": "CATARINAS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 35
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "741540188710",
       "nombre": "BASE FRICCION CG-125 VINI",
       "marca": "VINI",
@@ -1965,6 +1965,24 @@
       "activo": true
     },
     {
+      "sku": "TS12N7-4A",
+      "nombre": "BATERIA DE GEL 12N7-4A TECNOSTAR",
+      "marca": "TECNOSTAR",
+      "categoria": "BATERIAS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 28
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "TS12N7A-3A",
       "nombre": "BATERIA DE GEL 12N7A-3A TECNOSTAR",
       "marca": "TECNOSTAR",
@@ -2028,7 +2046,7 @@
       "precios": {
         "publico": 28
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -2046,7 +2064,7 @@
       "precios": {
         "publico": 23
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -2064,7 +2082,7 @@
       "precios": {
         "publico": 26
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -2082,7 +2100,7 @@
       "precios": {
         "publico": 28.5
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -2100,7 +2118,7 @@
       "precios": {
         "publico": 28
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -2154,7 +2172,7 @@
       "precios": {
         "publico": 3
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -3144,7 +3162,7 @@
       "precios": {
         "publico": 18
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -3450,7 +3468,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -3502,7 +3520,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 4
+        "publico": 5
       },
       "stock_status": "in_stock",
       "disponible": true,
@@ -4188,7 +4206,7 @@
       "precios": {
         "publico": 6
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -4683,6 +4701,24 @@
       "activo": true
     },
     {
+      "sku": "741540191028",
+      "nombre": "CABLE CLUTCH APACHE 200 VINI",
+      "marca": "VINI",
+      "categoria": "CABLES",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 8
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "1002817",
       "nombre": "CABLE CLUTCH BROSS CHINA NTR 125",
       "marca": "MEK",
@@ -4818,7 +4854,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -4935,6 +4971,24 @@
       "activo": true
     },
     {
+      "sku": "741540191288",
+      "nombre": "CABLE CLUTCH FZ250 VINI",
+      "marca": "VINI",
+      "categoria": "CABLES",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 10
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "1002769",
       "nombre": "CABLE CLUTCH GN 125",
       "marca": "MEK",
@@ -5016,7 +5070,7 @@
       "precios": {
         "publico": 5.5
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -5385,24 +5439,6 @@
       "activo": true
     },
     {
-      "sku": "741540191028",
-      "nombre": "CABLE DE CLUTCH APACHE 200 VINI",
-      "marca": "VINI",
-      "categoria": "CABLES",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 6.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "1002814",
       "nombre": "CABLE DE CLUTCH CG125-CG150 CORAL150",
       "marca": "MEK",
@@ -5466,7 +5502,7 @@
       "precios": {
         "publico": 4.25
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -5508,24 +5544,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100293.png",
       "imagen_size": 49635,
-      "activo": true
-    },
-    {
-      "sku": "741540191150",
-      "nombre": "CABLE FRENO DELANTERO NAVI 110",
-      "marca": "VINI",
-      "categoria": "CABLES",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 6.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
       "activo": true
     },
     {
@@ -5853,6 +5871,24 @@
       "activo": true
     },
     {
+      "sku": "741540191171",
+      "nombre": "CABLE VELOCIMETRO CB1 VINI",
+      "marca": "VINI",
+      "categoria": "CABLES",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 9
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "741540188009",
       "nombre": "CABLE VELOCIMETRO CBF125-CB1-CRUX110 VINI(FL)",
       "marca": "VINI",
@@ -6024,7 +6060,7 @@
       "precios": {
         "publico": 3.75
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -8031,6 +8067,24 @@
       "activo": true
     },
     {
+      "sku": "741540188511",
+      "nombre": "CARBURADOR HUNK 150/CBF 150 VINI(FL)",
+      "marca": "VINI",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 95.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540188511.png",
+      "imagen_size": 115538,
+      "activo": true
+    },
+    {
       "sku": "741540190683",
       "nombre": "CARBURADOR PULSAR 125NS VINI",
       "marca": "VINI",
@@ -8283,6 +8337,24 @@
       "activo": true
     },
     {
+      "sku": "HRO-511-DECAL",
+      "nombre": "CASCO CERTIFICADO HRO DOT 511",
+      "marca": "HRO",
+      "categoria": "CASCOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 54.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "HRO-514-DV-EVO",
       "nombre": "CASCO CERTIFICADO HRO DOT 514",
       "marca": "VINI",
@@ -8291,6 +8363,24 @@
       "empaque": "1*1",
       "precios": {
         "publico": 68.5
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
+      "sku": "HRO-MX04",
+      "nombre": "CASCO CERTIFICADO HRO DOT CROSS MX04 CON GOOGLES 2027 NEW MODEL",
+      "marca": "HRO",
+      "categoria": "CASCOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 83
       },
       "stock_status": "in_stock",
       "disponible": true,
@@ -8616,7 +8706,7 @@
       "precios": {
         "publico": 12.5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -10299,6 +10389,24 @@
       "activo": true
     },
     {
+      "sku": "741540191080",
+      "nombre": "CATARINA CB1/CB125F TWISTER 428-44T VINI",
+      "marca": "VINI",
+      "categoria": "CATARINAS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 18
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "741540190251",
       "nombre": "CATARINA CB190R",
       "marca": "VINI",
@@ -11649,6 +11757,24 @@
       "activo": true
     },
     {
+      "sku": "741540190381",
+      "nombre": "CENTRO CLUTCH COMPLETO HOT AK200SM",
+      "marca": "VINI",
+      "categoria": "EMBRAGUE",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 55
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540190381.png",
+      "imagen_size": 184823,
+      "activo": true
+    },
+    {
       "sku": "741540189170",
       "nombre": "CENTRO CLUTCH COMPLETO NAGA200/YARA200 VINI(RC)",
       "marca": "VINI",
@@ -11865,6 +11991,24 @@
       "activo": true
     },
     {
+      "sku": "741540189060",
+      "nombre": "CILINDRO COMPLETO AK150-TTR150-FORZA150-CG150 VARILLA PIN13 VINI(FL)",
+      "marca": "VINI",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 90
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540189060.png",
+      "imagen_size": 101597,
+      "activo": true
+    },
+    {
       "sku": "741540189058",
       "nombre": "CILINDRO COMPLETO AK200SM-SPITZER VARILLA PIN 15 200CC VINI(FL)",
       "marca": "VINI",
@@ -11880,6 +12024,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189058.png",
       "imagen_size": 104720,
+      "activo": true
+    },
+    {
+      "sku": "741540189894",
+      "nombre": "CILINDRO COMPLETO APACHE 160 4V",
+      "marca": "VINI",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 94
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540189894.png",
+      "imagen_size": 84349,
       "activo": true
     },
     {
@@ -12153,6 +12315,42 @@
       "activo": true
     },
     {
+      "sku": "741540189322",
+      "nombre": "CILINDRO COMPLETO FALCON 250-CR4-UM XTREET 250-SPITZER 250 KARISMA 230 VINI(FL)",
+      "marca": "VINI",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 106.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540189322.png",
+      "imagen_size": 89180,
+      "activo": true
+    },
+    {
+      "sku": "741540189423",
+      "nombre": "CILINDRO COMPLETO FREEDON FIRE125 / CG125",
+      "marca": "VINI",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 62
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540189423.png",
+      "imagen_size": 91150,
+      "activo": true
+    },
+    {
       "sku": "741540188202",
       "nombre": "CILINDRO COMPLETO FZ16",
       "marca": "VINI",
@@ -12294,6 +12492,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100019.png",
       "imagen_size": 95440,
+      "activo": true
+    },
+    {
+      "sku": "741540189054",
+      "nombre": "CILINDRO COMPLETO HERO HUNK 150 VINI(FL)",
+      "marca": "VINI",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 95
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540189054.png",
+      "imagen_size": 79560,
       "activo": true
     },
     {
@@ -12528,6 +12744,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540139001.png",
       "imagen_size": 96827,
+      "activo": true
+    },
+    {
+      "sku": "741540139002",
+      "nombre": "CILINDRO COMPLETO VARILLA PIN 15 SANLG SL150-(9) VINI(FL)",
+      "marca": "VINI",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 90
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540139002.png",
+      "imagen_size": 74852,
       "activo": true
     },
     {
@@ -13314,7 +13548,7 @@
       "precios": {
         "publico": 27
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -14079,6 +14313,24 @@
       "activo": true
     },
     {
+      "sku": "741540190718",
+      "nombre": "DISCO FRENO E-STORM125 VINI",
+      "marca": "VINI",
+      "categoria": "FRENOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 30.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540190718.png",
+      "imagen_size": 142396,
+      "activo": true
+    },
+    {
       "sku": "741540190254",
       "nombre": "DISCO FRENO GSX150/GIXXER (2016-2019)",
       "marca": "VINI",
@@ -14238,6 +14490,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540190847.png",
       "imagen_size": 73547,
+      "activo": true
+    },
+    {
+      "sku": "741540190826",
+      "nombre": "DISCO FRENO TRAS. XPULSE200-HUNK160-HORNET160",
+      "marca": "VINI",
+      "categoria": "FRENOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 28.75
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540190826.png",
+      "imagen_size": 88798,
       "activo": true
     },
     {
@@ -14814,6 +15084,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189096.png",
       "imagen_size": 86790,
+      "activo": true
+    },
+    {
+      "sku": "741540100722",
+      "nombre": "EJE LEVAS PULSAR 135 VINI(FL)",
+      "marca": "VINI",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 22
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540100722.png",
+      "imagen_size": 57231,
       "activo": true
     },
     {
@@ -16041,24 +16329,6 @@
       "activo": true
     },
     {
-      "sku": "741540100218",
-      "nombre": "ESTRIBO SET  CON BASE  HB-00604 VINI(FL)",
-      "marca": "VINI",
-      "categoria": "MISELANEA",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 10
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540100218.png",
-      "imagen_size": 78860,
-      "activo": true
-    },
-    {
       "sku": "741540100219",
       "nombre": "ESTRIBO SET GN  HB-00602A VINI(FL)",
       "marca": "VINI",
@@ -16680,7 +16950,7 @@
       "precios": {
         "publico": 7
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -16914,7 +17184,7 @@
       "precios": {
         "publico": 11
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -17742,7 +18012,7 @@
       "precios": {
         "publico": 4
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -17940,7 +18210,7 @@
       "precios": {
         "publico": 3.75
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -18396,6 +18666,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540188948.png",
       "imagen_size": 41274,
+      "activo": true
+    },
+    {
+      "sku": "741540191240",
+      "nombre": "GUIA CADENA TIEMPO SET GLAMOUR/IGNITOR 125 VINI",
+      "marca": "VINI",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 18
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
       "activo": true
     },
     {
@@ -18867,6 +19155,24 @@
       "activo": true
     },
     {
+      "sku": "741540189766",
+      "nombre": "HERRAMIENTA CUBO IMPACTO 8MM",
+      "marca": "VINI",
+      "categoria": "HERRAMIENTA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 7
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540189766.png",
+      "imagen_size": 80760,
+      "activo": true
+    },
+    {
       "sku": "741540189755",
       "nombre": "HERRAMIENTA CUBO TALADRO 32MM",
       "marca": "VINI",
@@ -19044,6 +19350,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189764.png",
       "imagen_size": 36921,
+      "activo": true
+    },
+    {
+      "sku": "741540189750",
+      "nombre": "HERRAMIENTA EXTENSION T 8MM VINI",
+      "marca": "VINI",
+      "categoria": "HERRAMIENTA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 6
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540189750.png",
+      "imagen_size": 36522,
       "activo": true
     },
     {
@@ -19821,6 +20145,24 @@
       "activo": true
     },
     {
+      "sku": "741540189780",
+      "nombre": "HERRAMIENTA VINI LLAVE INGLESA 19MM",
+      "marca": "VINI",
+      "categoria": "HERRAMIENTA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 8.75
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540189780.png",
+      "imagen_size": 44463,
+      "activo": true
+    },
+    {
       "sku": "741540189781",
       "nombre": "HERRAMIENTA VINI LLAVE INGLESA 22MM",
       "marca": "VINI",
@@ -19926,6 +20268,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189752.png",
       "imagen_size": 32208,
+      "activo": true
+    },
+    {
+      "sku": "741540189753",
+      "nombre": "HERRAMIENTA VINI LLAVE T 14MM",
+      "marca": "VINI",
+      "categoria": "HERRAMIENTA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 6
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540189753.png",
+      "imagen_size": 32451,
       "activo": true
     },
     {
@@ -20530,7 +20890,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 22
+        "publico": 32
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -20730,7 +21090,7 @@
       "precios": {
         "publico": 12
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -21622,13 +21982,13 @@
     },
     {
       "sku": "741540188543",
-      "nombre": "KIT CUNA STORM-CBF-INVICTA-NAVI-UNICOR-NOVA / KATANA MK1 DAYUN150-29 SMX250 VINI (FL)",
+      "nombre": "KIT CUNA STORM-CBF-INVICTA-NAVI-UNICOR-NOVA-KATANA MK1-DAYUN150-29 SMX250-HUNK160R VINI (FL)",
       "marca": "VINI",
       "categoria": "DIRECCION",
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 7.5
+        "publico": 12
       },
       "stock_status": "in_stock",
       "disponible": true,
@@ -22356,6 +22716,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189741.png",
       "imagen_size": 110141,
+      "activo": true
+    },
+    {
+      "sku": "741540191136",
+      "nombre": "KIT EMPAQUE FZ16 VINI",
+      "marca": "VINI",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 18
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
       "activo": true
     },
     {
@@ -24726,7 +25104,7 @@
       "precios": {
         "publico": 21
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -25275,24 +25653,6 @@
       "activo": true
     },
     {
-      "sku": "LA1A-3503-22",
-      "nombre": "LLANTA AXUS 120-70-17 LISA AX30F 6PR TUBULAR",
-      "marca": "AXUS",
-      "categoria": "LLANTAS Y TUBOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 49.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "LA1A-1332-22",
       "nombre": "LLANTA AXUS 120-80-17 LISA AX031 6PR TL PULSAR TUBULAR",
       "marca": "AXUS",
@@ -25671,24 +26031,6 @@
       "activo": true
     },
     {
-      "sku": "741540189935",
-      "nombre": "LLANTA VINI 90-90-17 VT1004 P918 LISA DEPORTIVA",
-      "marca": "VINI",
-      "categoria": "LLANTAS Y TUBOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 41
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189935.png",
-      "imagen_size": 65414,
-      "activo": true
-    },
-    {
       "sku": "1000536",
       "nombre": "LLAVIN IGNICION CGL125 GY8 XL200 AKT200T",
       "marca": "MEK",
@@ -25794,24 +26136,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1000539.jpg",
       "imagen_size": 70390,
-      "activo": true
-    },
-    {
-      "sku": "1006136",
-      "nombre": "LLAVIN IGNICION NAGA200",
-      "marca": "MEK",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 14.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1006136.png",
-      "imagen_size": 29689,
       "activo": true
     },
     {
@@ -26064,6 +26388,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540163204.png",
       "imagen_size": 73719,
+      "activo": true
+    },
+    {
+      "sku": "741540188309",
+      "nombre": "MANECILLA FRENO DISCO DAKAR 200 BOMBAS METALICAS MOTO CHINA VINI",
+      "marca": "VINI",
+      "categoria": "MISELANEA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 4.5
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540188309.png",
+      "imagen_size": 43974,
       "activo": true
     },
     {
@@ -27201,6 +27543,24 @@
       "activo": true
     },
     {
+      "sku": "741540100412",
+      "nombre": "MOTOR ARRANQUE GN125H",
+      "marca": "VINI",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 37.25
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540100412.png",
+      "imagen_size": 71797,
+      "activo": true
+    },
+    {
       "sku": "741540100242",
       "nombre": "MOTOR ARRANQUE GY200/CG200/AK200SM-11 DIENTES",
       "marca": "VINI",
@@ -27939,24 +28299,6 @@
       "activo": true
     },
     {
-      "sku": "741540188926",
-      "nombre": "PASTILLA FRENO CRB250R / CR4 8MM / CYCLONE150 / SERPENTO TORNADO250",
-      "marca": "VINI",
-      "categoria": "PASTILLA DE FRENO",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 7
-      },
-      "stock_status": "in_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188926.png",
-      "imagen_size": 66026,
-      "activo": true
-    },
-    {
       "sku": "741540188488",
       "nombre": "PASTILLA FRENO CYCLONE 150 VINI(FL)",
       "marca": "VINI",
@@ -28137,6 +28479,24 @@
       "activo": true
     },
     {
+      "sku": "P10052",
+      "nombre": "PASTILLA FRENO HONDA INVICTA IMBRA",
+      "marca": "NRP",
+      "categoria": "PASTILLA DE FRENO",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 3.75
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "741540188990",
       "nombre": "PASTILLA FRENO HUNCK 150- ZMR230 / UNICOR (DELANTERAS)",
       "marca": "VINI",
@@ -28146,7 +28506,7 @@
       "precios": {
         "publico": 7
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -29298,7 +29658,7 @@
       "precios": {
         "publico": 10
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -29352,7 +29712,7 @@
       "precios": {
         "publico": 10
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -29640,7 +30000,7 @@
       "precios": {
         "publico": 12
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -29658,7 +30018,7 @@
       "precios": {
         "publico": 11
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -30576,7 +30936,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -30648,7 +31008,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -30726,6 +31086,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540178003.png",
       "imagen_size": 93563,
+      "activo": true
+    },
+    {
+      "sku": "741540178004",
+      "nombre": "PIÑON ATAQUE XL 16T VINI (FL)",
+      "marca": "VINI",
+      "categoria": "PIÑONES",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 6
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540178004.png",
+      "imagen_size": 88048,
       "activo": true
     },
     {
@@ -31233,6 +31611,24 @@
       "activo": true
     },
     {
+      "sku": "741540190147",
+      "nombre": "PLANTA FXR200 VINI",
+      "marca": "VINI",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 34.25
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540190147.png",
+      "imagen_size": 164552,
+      "activo": true
+    },
+    {
       "sku": "SC026",
       "nombre": "PLANTA FZ 3.0-2.0 / FZ25 / SZ 150D",
       "marca": "NRP",
@@ -31593,21 +31989,21 @@
       "activo": true
     },
     {
-      "sku": "SC033",
-      "nombre": "PLANTA STRYKER 125",
-      "marca": "NRP",
+      "sku": "741540188267",
+      "nombre": "PLANTA STORM 125-V-MEN VINI(FL)",
+      "marca": "VINI",
       "categoria": "MOTOR",
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 34.25
+        "publico": 35
       },
       "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
+      "imagen": "imagenes/741540188267.png",
+      "imagen_size": 136349,
       "activo": true
     },
     {
@@ -31834,7 +32230,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 15.5
+        "publico": 17
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -32250,7 +32646,7 @@
       "precios": {
         "publico": 11
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -32943,24 +33339,6 @@
       "activo": true
     },
     {
-      "sku": "VR008",
-      "nombre": "REGULADOR VOLTAJE CB 190R",
-      "marca": "NRP",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 21.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "VR010",
       "nombre": "REGULADOR VOLTAJE CGL 125",
       "marca": "NRP",
@@ -33444,6 +33822,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540190478.png",
       "imagen_size": 131845,
+      "activo": true
+    },
+    {
+      "sku": "741540188614",
+      "nombre": "RELOJ ASPIROMETRO FREEDOM FIRE",
+      "marca": "VINI",
+      "categoria": "MISELANEA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 30
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540188614.png",
+      "imagen_size": 109517,
       "activo": true
     },
     {
@@ -34374,12 +34770,30 @@
       "precios": {
         "publico": 3.5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
       "imagen": "imagenes/FOS017.jpg",
       "imagen_size": 5737,
+      "activo": true
+    },
+    {
+      "sku": "741540100798",
+      "nombre": "RETENEDOR BARRA 37X50X11 INDIVIDUAL VINI(RC)",
+      "marca": "VINI",
+      "categoria": "SELLO BARRA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 4
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540100798.jpg",
+      "imagen_size": 7387,
       "activo": true
     },
     {
@@ -34410,7 +34824,7 @@
       "precios": {
         "publico": 2.75
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -35292,7 +35706,7 @@
       "precios": {
         "publico": 10.25
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -36705,6 +37119,24 @@
       "activo": true
     },
     {
+      "sku": "741540191114",
+      "nombre": "SWITCH IGNICION GN125F VINI",
+      "marca": "VINI",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 22
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "741540191116",
       "nombre": "SWITCH IGNICION GN125H 6 WIRES VINI",
       "marca": "VINI",
@@ -36720,6 +37152,24 @@
       "disponibilidad": "inmediato",
       "imagen": "",
       "imagen_size": 0,
+      "activo": true
+    },
+    {
+      "sku": "741540100258",
+      "nombre": "SWITCH IGNICION GN125H VINI (FL)",
+      "marca": "VINI",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 9
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540100258.png",
+      "imagen_size": 87814,
       "activo": true
     },
     {
@@ -36990,6 +37440,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540191212.png",
       "imagen_size": 105243,
+      "activo": true
+    },
+    {
+      "sku": "741540162606",
+      "nombre": "SWITCH LH LUCES CGL125",
+      "marca": "VINI",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 16
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540162606.png",
+      "imagen_size": 89713,
       "activo": true
     },
     {
@@ -37361,6 +37829,24 @@
       "empaque": "1*1",
       "precios": {
         "publico": 12.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
+      "sku": "741540191208",
+      "nombre": "SWITCH RH FZ3.0 VINI",
+      "marca": "VINI",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 25
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -38322,6 +38808,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540188656.png",
       "imagen_size": 77473,
+      "activo": true
+    },
+    {
+      "sku": "741540190594",
+      "nombre": "VALVULA GAS AK 200SM/180XM",
+      "marca": "VINI",
+      "categoria": "REPUESTOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 8
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
       "activo": true
     },
     {
@@ -53463,24 +53967,6 @@
       "activo": true
     },
     {
-      "sku": "741540191288",
-      "nombre": "CABLE CLUTCH FZ250 VINI",
-      "marca": "VINI",
-      "categoria": "TRANSMISION",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "741540100598",
       "nombre": "CABLE CLUTCH GXT200 VINI",
       "marca": "VINI",
@@ -55623,24 +56109,6 @@
       "activo": true
     },
     {
-      "sku": "HRO-511-DECAL",
-      "nombre": "CASCO CERTIFICADO HRO DOT 511",
-      "marca": "VINI",
-      "categoria": "CASCOS",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "HRO-511-SOLID",
       "nombre": "CASCO CERTIFICADO HRO DOT 511 SOLID",
       "marca": "VINI",
@@ -55944,24 +56412,6 @@
       "disponibilidad": "a_pedido",
       "imagen": "imagenes/741540190476.png",
       "imagen_size": 85122,
-      "activo": true
-    },
-    {
-      "sku": "741540191080",
-      "nombre": "CATARINA CB1/CB125F TWISTER 428-44T VINI",
-      "marca": "VINI",
-      "categoria": "TRANSMISION",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "",
-      "imagen_size": 0,
       "activo": true
     },
     {
@@ -63831,24 +64281,6 @@
       "activo": true
     },
     {
-      "sku": "741540191240",
-      "nombre": "GUIA CADENA TIEMPO SET GLAMOUR125/IGNITIOR125 VINI",
-      "marca": "VINI",
-      "categoria": "TRANSMISION",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "741540188293",
       "nombre": "GUIA CADENA TIEMPO SET PULSAR 135 VINI",
       "marca": "VINI",
@@ -67374,24 +67806,6 @@
       "disponibilidad": "a_pedido",
       "imagen": "imagenes/741540188605.png",
       "imagen_size": 95189,
-      "activo": true
-    },
-    {
-      "sku": "741540191136",
-      "nombre": "KIT EMPAQUE FZ16 VINI",
-      "marca": "VINI",
-      "categoria": "REPUESTOS",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "",
-      "imagen_size": 0,
       "activo": true
     },
     {
@@ -78483,24 +78897,6 @@
       "activo": true
     },
     {
-      "sku": "P10052",
-      "nombre": "PASTILLA FRENO HONDA INVICTA IMBRA",
-      "marca": "VINI",
-      "categoria": "FRENOS",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "1017724",
       "nombre": "PASTILLA FRENO JAPAN CBR600F",
       "marca": "VINI",
@@ -85487,24 +85883,6 @@
     {
       "sku": "741540100479",
       "nombre": "SWITCH IGNICION DISCOVER 125ST VINI",
-      "marca": "VINI",
-      "categoria": "REPUESTOS",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "741540191114",
-      "nombre": "SWITCH IGNICION GN125F VINI",
       "marca": "VINI",
       "categoria": "REPUESTOS",
       "presentacion": "UND",
