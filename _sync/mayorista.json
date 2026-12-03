@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T11:42:11.381Z",
+  "generated_at": "2026-12-03T15:45:42.723Z",
   "note": "Precios mayoristas. Archivo INTERNO del sync. Servido SOLO por /api/catalogo/mayorista tras validar sesión. Bloqueado al público directo por functions/_sync/[[path]].js.",
-  "count": 2194,
+  "count": 2232,
   "precios": {
     "20705": {
       "taller": 16,
@@ -67,6 +67,10 @@
       "taller": 2.75,
       "distribuidor": 2.25
     },
+    "1000163": {
+      "taller": 4,
+      "distribuidor": 3.5
+    },
     "1000175": {
       "taller": 17,
       "distribuidor": 14.5
@@ -102,6 +106,10 @@
     "1000280": {
       "taller": 13.75,
       "distribuidor": 11.75
+    },
+    "1000291": {
+      "taller": 9.5,
+      "distribuidor": 8
     },
     "1000325": {
       "taller": 3,
@@ -174,6 +182,10 @@
     "1000548": {
       "taller": 6,
       "distribuidor": 5
+    },
+    "1000551": {
+      "taller": 5.75,
+      "distribuidor": 4.75
     },
     "1000567": {
       "taller": 6,
@@ -250,6 +262,10 @@
     "1000905": {
       "taller": 2.5,
       "distribuidor": 2
+    },
+    "1000998": {
+      "taller": 4.75,
+      "distribuidor": 4
     },
     "1000999": {
       "taller": 4.25,
@@ -367,6 +383,10 @@
       "taller": 34.75,
       "distribuidor": 29.75
     },
+    "1001283": {
+      "taller": 29,
+      "distribuidor": 24.75
+    },
     "1001286": {
       "taller": 19.75,
       "distribuidor": 16.75
@@ -407,6 +427,10 @@
       "taller": 5,
       "distribuidor": 4.25
     },
+    "1001515": {
+      "taller": 4.5,
+      "distribuidor": 4
+    },
     "1001519": {
       "taller": 6.75,
       "distribuidor": 5.5
@@ -435,6 +459,10 @@
       "taller": 4,
       "distribuidor": 3.5
     },
+    "1001582": {
+      "taller": 3.5,
+      "distribuidor": 3
+    },
     "1001584": {
       "taller": 10.5,
       "distribuidor": 9
@@ -446,6 +474,10 @@
     "1001602": {
       "taller": 0.5,
       "distribuidor": 0.35
+    },
+    "1001605": {
+      "taller": 13,
+      "distribuidor": 11
     },
     "1001625": {
       "taller": 76.25,
@@ -483,6 +515,10 @@
       "taller": 3.75,
       "distribuidor": 3.25
     },
+    "1001700": {
+      "taller": 25.5,
+      "distribuidor": 21.75
+    },
     "1001701": {
       "taller": 28.75,
       "distribuidor": 24.25
@@ -518,6 +554,10 @@
     "1002121": {
       "taller": 5.25,
       "distribuidor": 4.5
+    },
+    "1002143": {
+      "taller": 7,
+      "distribuidor": 6
     },
     "1002204": {
       "taller": 3.5,
@@ -571,6 +611,10 @@
       "taller": 3,
       "distribuidor": 2.5
     },
+    "1002451": {
+      "taller": 6,
+      "distribuidor": 5
+    },
     "1002473": {
       "taller": 15.25,
       "distribuidor": 12.75
@@ -590,6 +634,10 @@
     "1002577": {
       "taller": 0.25,
       "distribuidor": 0.15
+    },
+    "1002583": {
+      "taller": 2,
+      "distribuidor": 1.5
     },
     "1002588": {
       "taller": 2.5,
@@ -759,6 +807,10 @@
       "taller": 12,
       "distribuidor": 10.25
     },
+    "1003089": {
+      "taller": 29,
+      "distribuidor": 24.75
+    },
     "1003097": {
       "taller": 7.5,
       "distribuidor": 6.25
@@ -842,6 +894,10 @@
     "1003299": {
       "taller": 12,
       "distribuidor": 10.25
+    },
+    "1003329": {
+      "taller": 0.5,
+      "distribuidor": 0.35
     },
     "1003335": {
       "taller": 3.5,
@@ -939,9 +995,17 @@
       "taller": 1,
       "distribuidor": 1
     },
+    "1003587": {
+      "taller": 0.75,
+      "distribuidor": 0.75
+    },
     "1003616": {
       "taller": 9.25,
       "distribuidor": 7.75
+    },
+    "1003661": {
+      "taller": 7,
+      "distribuidor": 6
     },
     "1003700": {
       "taller": 2.5,
@@ -983,6 +1047,10 @@
       "taller": 9.75,
       "distribuidor": 8.25
     },
+    "1004096": {
+      "taller": 2.25,
+      "distribuidor": 2
+    },
     "1004097": {
       "taller": 5.5,
       "distribuidor": 4.75
@@ -990,6 +1058,10 @@
     "1004103": {
       "taller": 8.25,
       "distribuidor": 7
+    },
+    "1004107": {
+      "taller": 7,
+      "distribuidor": 5.5
     },
     "1004125": {
       "taller": 5,
@@ -1023,9 +1095,17 @@
       "taller": 25,
       "distribuidor": 23
     },
+    "1004303": {
+      "taller": 16,
+      "distribuidor": 13.5
+    },
     "1004369": {
       "taller": 9.75,
       "distribuidor": 8.25
+    },
+    "1004418": {
+      "taller": 5,
+      "distribuidor": 4.25
     },
     "1004419": {
       "taller": 2.75,
@@ -1034,6 +1114,10 @@
     "1004421": {
       "taller": 40,
       "distribuidor": 32
+    },
+    "1004426": {
+      "taller": 2,
+      "distribuidor": 1.5
     },
     "1004454": {
       "taller": 3.75,
@@ -1211,6 +1295,14 @@
       "taller": 15,
       "distribuidor": 13
     },
+    "1005523": {
+      "taller": 14.25,
+      "distribuidor": 12.25
+    },
+    "1005526": {
+      "taller": 6.75,
+      "distribuidor": 5.75
+    },
     "1005609": {
       "taller": 21,
       "distribuidor": 18
@@ -1235,6 +1327,10 @@
       "taller": 3,
       "distribuidor": 2.5
     },
+    "1005708": {
+      "taller": 2.5,
+      "distribuidor": 2
+    },
     "1005824": {
       "taller": 5,
       "distribuidor": 4.25
@@ -1246,6 +1342,10 @@
     "1005850": {
       "taller": 17,
       "distribuidor": 15
+    },
+    "1005852": {
+      "taller": 31.25,
+      "distribuidor": 26.75
     },
     "1005917": {
       "taller": 17,
@@ -1395,6 +1495,10 @@
       "taller": 3.75,
       "distribuidor": 3.25
     },
+    "1006136": {
+      "taller": 8.25,
+      "distribuidor": 7.25
+    },
     "1006146": {
       "taller": 1,
       "distribuidor": 0.75
@@ -1535,6 +1639,10 @@
       "taller": 2,
       "distribuidor": 1.75
     },
+    "1006505": {
+      "taller": 8.5,
+      "distribuidor": 7.25
+    },
     "1006507": {
       "taller": 8,
       "distribuidor": 6.75
@@ -1550,6 +1658,10 @@
     "1006530": {
       "taller": 13,
       "distribuidor": 12.25
+    },
+    "1006531": {
+      "taller": 7,
+      "distribuidor": 6
     },
     "1006548": {
       "taller": 0.6,
@@ -1623,6 +1735,14 @@
       "taller": 19,
       "distribuidor": 17
     },
+    "2000007": {
+      "taller": 13.75,
+      "distribuidor": 11.75
+    },
+    "2000009": {
+      "taller": 8,
+      "distribuidor": 6.75
+    },
     "2000012": {
       "taller": 65,
       "distribuidor": 55
@@ -1631,13 +1751,25 @@
       "taller": 70,
       "distribuidor": 59.5
     },
+    "2000018": {
+      "taller": 65,
+      "distribuidor": 55
+    },
     "2000019": {
       "taller": 66.5,
       "distribuidor": 56.5
     },
+    "2000022": {
+      "taller": 0.6,
+      "distribuidor": 0.5
+    },
     "2000027": {
       "taller": 6.25,
       "distribuidor": 5.5
+    },
+    "2000029": {
+      "taller": 10.25,
+      "distribuidor": 8.75
     },
     "2000031": {
       "taller": 18,
@@ -1870,10 +2002,6 @@
     "741540189674": {
       "taller": 10,
       "distribuidor": 8.5
-    },
-    "741540189639": {
-      "taller": 11.5,
-      "distribuidor": 10
     },
     "741540189838": {
       "taller": 9.5,
@@ -2910,6 +3038,10 @@
     "741540100121": {
       "taller": 15.5,
       "distribuidor": 14
+    },
+    "741540189013": {
+      "taller": 18,
+      "distribuidor": 16.75
     },
     "741540100812": {
       "taller": 25,
@@ -4839,6 +4971,10 @@
       "taller": 5,
       "distribuidor": 4.5
     },
+    "995602802433": {
+      "taller": 4.5,
+      "distribuidor": 4
+    },
     "741540100478": {
       "taller": 6.5,
       "distribuidor": 5.5
@@ -6379,6 +6515,10 @@
       "taller": 37.5,
       "distribuidor": 35.25
     },
+    "LA1A-3701-22": {
+      "taller": 33,
+      "distribuidor": 31
+    },
     "LA1A-2808-22": {
       "taller": 34.75,
       "distribuidor": 32.75
@@ -6395,9 +6535,17 @@
       "taller": 32,
       "distribuidor": 30
     },
+    "LA1A-3603-22": {
+      "taller": 35,
+      "distribuidor": 32.75
+    },
     "LA1C-3301-22": {
       "taller": 33,
       "distribuidor": 30.75
+    },
+    "LA1A-3341-12": {
+      "taller": 40.5,
+      "distribuidor": 37.75
     },
     "LA1A-3507-22": {
       "taller": 43.25,
@@ -6406,10 +6554,6 @@
     "LA1A-3801-22": {
       "taller": 42,
       "distribuidor": 39.25
-    },
-    "LA1A-3506-22": {
-      "taller": 40.75,
-      "distribuidor": 38.25
     },
     "LA1A-3504-22": {
       "taller": 49.5,
@@ -6435,9 +6579,21 @@
       "taller": 37.25,
       "distribuidor": 35
     },
+    "LA1A-3901-22": {
+      "taller": 20.5,
+      "distribuidor": 19.25
+    },
     "LA1A-3705-22": {
       "taller": 33,
       "distribuidor": 31
+    },
+    "LA1A-0905-22": {
+      "taller": 23.5,
+      "distribuidor": 22
+    },
+    "LA1A-3702-22": {
+      "taller": 32.5,
+      "distribuidor": 30.25
     },
     "LA1A-0702-22": {
       "taller": 31,
@@ -6501,7 +6657,7 @@
     },
     "741540163304": {
       "taller": 5.75,
-      "distribuidor": 4.75
+      "distribuidor": 5.25
     },
     "741540100402": {
       "taller": 3.75,
@@ -7862,10 +8018,6 @@
     "741540190478": {
       "taller": 49.75,
       "distribuidor": 42.25
-    },
-    "741540188614": {
-      "taller": 24.5,
-      "distribuidor": 21
     },
     "741540188766": {
       "taller": 1.5,

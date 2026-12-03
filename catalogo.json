@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T11:42:11.374Z",
-  "count": 5692,
+  "generated_at": "2026-12-03T15:45:42.717Z",
+  "count": 5726,
   "productos": [
     {
       "sku": "104105",
@@ -489,6 +489,24 @@
       "activo": true
     },
     {
+      "sku": "1001605",
+      "nombre": "ARNES COMPLETO MG125-7-CG125-MG150-7S-FT125",
+      "marca": "MEK",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 15.75
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1001605.png",
+      "imagen_size": 1147923,
+      "activo": true
+    },
+    {
       "sku": "1005609",
       "nombre": "ARNES ELECTRICO GXT200 GN",
       "marca": "MEK",
@@ -795,6 +813,24 @@
       "activo": true
     },
     {
+      "sku": "1004426",
+      "nombre": "BALERO 6005 2RS",
+      "marca": "MEK",
+      "categoria": "BALEROS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 3
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1004426.png",
+      "imagen_size": 39167,
+      "activo": true
+    },
+    {
       "sku": "6006-2RS",
       "nombre": "BALERO 6006 KOYO",
       "marca": "KOYO",
@@ -912,7 +948,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -1263,24 +1299,6 @@
       "activo": true
     },
     {
-      "sku": "741540189639",
-      "nombre": "BALERO CIGUEÑAL CB160F VINI(FL)",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 14.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189639.png",
-      "imagen_size": 115939,
-      "activo": true
-    },
-    {
       "sku": "741540189838",
       "nombre": "BALERO CIGUEÑAL HORNET 160 (6207) VINI (FL)",
       "marca": "VINI",
@@ -1512,6 +1530,24 @@
       "disponibilidad": "inmediato",
       "imagen": "",
       "imagen_size": 0,
+      "activo": true
+    },
+    {
+      "sku": "1005708",
+      "nombre": "BALERO MEK PRO 6301 2RS/NAGA200",
+      "marca": "MEK",
+      "categoria": "BALEROS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 4
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1005708.png",
+      "imagen_size": 27592,
       "activo": true
     },
     {
@@ -2082,7 +2118,7 @@
       "precios": {
         "publico": 26
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -2631,6 +2667,24 @@
       "activo": true
     },
     {
+      "sku": "1004303",
+      "nombre": "BOBINA GN 125",
+      "marca": "MEK",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 19.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1004303.png",
+      "imagen_size": 43013,
+      "activo": true
+    },
+    {
       "sku": "1003051",
       "nombre": "BOBINA MAGNETO 11T GY6(125-150) SCOOTER",
       "marca": "MEK",
@@ -3117,6 +3171,24 @@
       "activo": true
     },
     {
+      "sku": "1000291",
+      "nombre": "BOMBA DE FRENO TRACERA TT200 MEK",
+      "marca": "MEK",
+      "categoria": "FRENOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 18
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1000291.jpg",
+      "imagen_size": 46697,
+      "activo": true
+    },
+    {
       "sku": "741540190667",
       "nombre": "BOMBA FRENO AK TTR180 / TTX180",
       "marca": "VINI",
@@ -3450,7 +3522,7 @@
       "precios": {
         "publico": 4
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -4639,6 +4711,24 @@
         "publico": 6
       },
       "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
+      "sku": "2000022",
+      "nombre": "CABLE CHULON CONDUCTOR STD (3M)",
+      "marca": "MEK",
+      "categoria": "CABLES",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 2
+      },
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -6750,6 +6840,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100121.png",
       "imagen_size": 113973,
+      "activo": true
+    },
+    {
+      "sku": "741540189013",
+      "nombre": "CADENA TRACCION 520HX120 GOLDEN VINI(FL)",
+      "marca": "VINI",
+      "categoria": "CADENAS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 29
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540189013.png",
+      "imagen_size": 163491,
       "activo": true
     },
     {
@@ -9201,6 +9309,24 @@
       "activo": true
     },
     {
+      "sku": "1002143",
+      "nombre": "CATARINA 428H-45T YBR125 COBRA 125 FT 125 4 HOYOS",
+      "marca": "MEK",
+      "categoria": "CATARINAS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 11
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1002143.png",
+      "imagen_size": 47482,
+      "activo": true
+    },
+    {
       "sku": "1003097",
       "nombre": "CATARINA 428H-46T DEFENDER 150 6 HOYOS",
       "marca": "MEK",
@@ -10199,6 +10325,24 @@
       "empaque": "1*1",
       "precios": {
         "publico": 14.25
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
+      "sku": "1006505",
+      "nombre": "CATARINA 520H 40T HUNK160",
+      "marca": "MEK",
+      "categoria": "CATARINAS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 10.5
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -11304,6 +11448,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540188350.png",
       "imagen_size": 70151,
+      "activo": true
+    },
+    {
+      "sku": "1006531",
+      "nombre": "CDI MEK PRO CORRIENTE DIRECTA CUADRADO ELECTRONICO",
+      "marca": "MEK",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 12
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
       "activo": true
     },
     {
@@ -13107,6 +13269,24 @@
       "activo": true
     },
     {
+      "sku": "1003089",
+      "nombre": "CLUTCH TRASERO COMPLETO GY6",
+      "marca": "MEK",
+      "categoria": "REPUESTOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 35.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1003089.jpg",
+      "imagen_size": 317169,
+      "activo": true
+    },
+    {
       "sku": "741540190570",
       "nombre": "CONECTOR CUADRADO PARA CDI CG200",
       "marca": "VINI",
@@ -14115,6 +14295,24 @@
       "activo": true
     },
     {
+      "sku": "2000029",
+      "nombre": "DISCO FRENO DELANTERO CR1",
+      "marca": "MEK",
+      "categoria": "FRENOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 12.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "741540190000",
       "nombre": "DISCO FRENO DELANTERO FALCON 250-CR4 VINI",
       "marca": "VINI",
@@ -14742,6 +14940,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1003568.jpg",
       "imagen_size": 171452,
+      "activo": true
+    },
+    {
+      "sku": "1004107",
+      "nombre": "EJE CAMBIO C/CUNA CG125",
+      "marca": "MEK",
+      "categoria": "DIRECCION",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 12
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1004107.png",
+      "imagen_size": 22903,
       "activo": true
     },
     {
@@ -15771,6 +15987,24 @@
       "activo": true
     },
     {
+      "sku": "1003587",
+      "nombre": "EMPAQUE CULATA-CILINDRO  CG150",
+      "marca": "MEK",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 1
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1003587.png",
+      "imagen_size": 36740,
+      "activo": true
+    },
+    {
       "sku": "RMEMP-D14-2",
       "nombre": "EMPAQUE DE CARTER MK1",
       "marca": "KATANA",
@@ -16146,6 +16380,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100769.png",
       "imagen_size": 71667,
+      "activo": true
+    },
+    {
+      "sku": "1005526",
+      "nombre": "ESPEJO SET RETROVISORES CR1",
+      "marca": "MEK",
+      "categoria": "ESPEJOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 8
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1005526.png",
+      "imagen_size": 17095,
       "activo": true
     },
     {
@@ -17067,6 +17319,24 @@
       "activo": true
     },
     {
+      "sku": "995602802433",
+      "nombre": "FILTRO AIRE CRUX110",
+      "marca": "MEK",
+      "categoria": "FILTROS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 8.25
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/995602802433.jpg",
+      "imagen_size": 475306,
+      "activo": true
+    },
+    {
       "sku": "741540100478",
       "nombre": "FILTRO AIRE DISCOVER 125 ST VINI(FL)",
       "marca": "VINI",
@@ -17913,6 +18183,24 @@
       "activo": true
     },
     {
+      "sku": "1003329",
+      "nombre": "FILTRO COMBUSTIBLE UNIVERSAL",
+      "marca": "MEK",
+      "categoria": "FILTROS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 1.25
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1003329.png",
+      "imagen_size": 37516,
+      "activo": true
+    },
+    {
       "sku": "741540188617",
       "nombre": "FILTRO GASOLINA CON ROSCA UNIVERSAL VINI (RC)",
       "marca": "VINI",
@@ -18504,6 +18792,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1004021.png",
       "imagen_size": 35068,
+      "activo": true
+    },
+    {
+      "sku": "1005523",
+      "nombre": "GUARDAFANGO DELANTERO NEGRO CR1",
+      "marca": "MEK",
+      "categoria": "MISELANEA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 17.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1005523.png",
+      "imagen_size": 18009,
       "activo": true
     },
     {
@@ -20685,6 +20991,24 @@
       "activo": true
     },
     {
+      "sku": "1004096",
+      "nombre": "KIT AGUJAS CARBURADOR CG200 AKT200TT YARA200 FXR200",
+      "marca": "MEK",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 2.75
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1004096.png",
+      "imagen_size": 9212,
+      "activo": true
+    },
+    {
       "sku": "1005137",
       "nombre": "KIT ANILLOS DE PISTON CBB250",
       "marca": "MEK",
@@ -21276,6 +21600,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189537.png",
       "imagen_size": 50236,
+      "activo": true
+    },
+    {
+      "sku": "1002451",
+      "nombre": "KIT BUSHING CATARINA C-PERNO",
+      "marca": "MEK",
+      "categoria": "REPUESTOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 7.5
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1002451.jpg",
+      "imagen_size": 143278,
       "activo": true
     },
     {
@@ -22395,6 +22737,24 @@
       "activo": true
     },
     {
+      "sku": "1004418",
+      "nombre": "KIT EMPAQUE CG200 63.5MM BALANCEADO YARA200",
+      "marca": "MEK",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 8
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1004418.png",
+      "imagen_size": 36739,
+      "activo": true
+    },
+    {
       "sku": "1004419",
       "nombre": "KIT EMPAQUE CGB200 67MM BALANCEADO AKT200TT",
       "marca": "MOTUL",
@@ -22734,6 +23094,24 @@
       "disponibilidad": "inmediato",
       "imagen": "",
       "imagen_size": 0,
+      "activo": true
+    },
+    {
+      "sku": "1003661",
+      "nombre": "KIT EMPAQUE GN125",
+      "marca": "MEK",
+      "categoria": "REPUESTOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 9
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1003661.png",
+      "imagen_size": 40378,
       "activo": true
     },
     {
@@ -23274,6 +23652,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1001246.jpg",
       "imagen_size": 112753,
+      "activo": true
+    },
+    {
+      "sku": "1001700",
+      "nombre": "KIT MANECILLA ALUMINIO UNIVERSAL ROJAS MEK",
+      "marca": "MEK",
+      "categoria": "ACCESORIOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 31.25
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1001700.png",
+      "imagen_size": 17972,
       "activo": true
     },
     {
@@ -24318,6 +24714,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1004617-1.png",
       "imagen_size": 45182,
+      "activo": true
+    },
+    {
+      "sku": "2000009",
+      "nombre": "KIT TAPADERA LATERAL GN150 NEGRO",
+      "marca": "MEK",
+      "categoria": "ACCESORIOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 14
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/2000009.png",
+      "imagen_size": 37193,
       "activo": true
     },
     {
@@ -25599,6 +26013,24 @@
       "activo": true
     },
     {
+      "sku": "LA1A-3701-22",
+      "nombre": "LLANTA AXUS 110-90-17 DOBLE PROPOSITO AX9184 6PR TL TUBULAR",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 36
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-3701-22.png",
+      "imagen_size": 96196,
+      "activo": true
+    },
+    {
       "sku": "LA1A-2808-22",
       "nombre": "LLANTA AXUS 110-90-17 DOBLE PROPOSITO AX923 66P TL",
       "marca": "AXUS",
@@ -25671,6 +26103,24 @@
       "activo": true
     },
     {
+      "sku": "LA1A-3603-22",
+      "nombre": "LLANTA AXUS 120-90-17 DOBLE PROPOSITO AX7231",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 38.25
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-3603-22.png",
+      "imagen_size": 95946,
+      "activo": true
+    },
+    {
       "sku": "LA1C-3301-22",
       "nombre": "LLANTA AXUS 130-70-12 LISA AX4484 62J TL",
       "marca": "AXUS",
@@ -25686,6 +26136,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/LA1C-3301-22.png",
       "imagen_size": 82763,
+      "activo": true
+    },
+    {
+      "sku": "LA1A-3341-12",
+      "nombre": "LLANTA AXUS 130-70-17 LISA  AX298 4PR TL RADIAL",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 44
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-3341-12.png",
+      "imagen_size": 72575,
       "activo": true
     },
     {
@@ -25722,24 +26190,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/LA1A-3801-22.png",
       "imagen_size": 54692,
-      "activo": true
-    },
-    {
-      "sku": "LA1A-3506-22",
-      "nombre": "LLANTA AXUS 140-70-17 LISA AX30 DEPORTIVAS",
-      "marca": "AXUS",
-      "categoria": "LLANTAS Y TUBOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 44.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
       "activo": true
     },
     {
@@ -25851,6 +26301,24 @@
       "activo": true
     },
     {
+      "sku": "LA1A-3901-22",
+      "nombre": "LLANTA AXUS 80-90-17 AX6138",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 22.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-3901-22.png",
+      "imagen_size": 96619,
+      "activo": true
+    },
+    {
       "sku": "LA1A-3705-22",
       "nombre": "LLANTA AXUS 90-90-17 DOBLE PROPOSITO AX9184",
       "marca": "AXUS",
@@ -25866,6 +26334,42 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/LA1A-3705-22.png",
       "imagen_size": 96217,
+      "activo": true
+    },
+    {
+      "sku": "LA1A-0905-22",
+      "nombre": "LLANTA AXUS 90-90-17 LISA AX1155 56P TL",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 25.75
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-0905-22.png",
+      "imagen_size": 89710,
+      "activo": true
+    },
+    {
+      "sku": "LA1A-3702-22",
+      "nombre": "LLANTA AXUS 90-90-18 DOBLE PROPOSITO AX9184 6PR TL TUBULAR",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 35.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-3702-22.png",
+      "imagen_size": 96279,
       "activo": true
     },
     {
@@ -26031,6 +26535,24 @@
       "activo": true
     },
     {
+      "sku": "1001515",
+      "nombre": "LLAVIN IGNICIO CG125 XL 125 GXT200",
+      "marca": "MEK",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 7.75
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1001515.png",
+      "imagen_size": 38196,
+      "activo": true
+    },
+    {
       "sku": "1000536",
       "nombre": "LLAVIN IGNICION CGL125 GY8 XL200 AKT200T",
       "marca": "MEK",
@@ -26136,6 +26658,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1000539.jpg",
       "imagen_size": 70390,
+      "activo": true
+    },
+    {
+      "sku": "1006136",
+      "nombre": "LLAVIN IGNICION NAGA200",
+      "marca": "MEK",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 14.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1006136.png",
+      "imagen_size": 29689,
       "activo": true
     },
     {
@@ -27018,6 +27558,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1002475.png",
       "imagen_size": 19319,
+      "activo": true
+    },
+    {
+      "sku": "1005852",
+      "nombre": "MANUBRIO DECORADO NEGRO",
+      "marca": "MEK",
+      "categoria": "ACCESORIOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 38.25
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
       "activo": true
     },
     {
@@ -31062,7 +31620,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -31230,6 +31788,42 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100404.png",
       "imagen_size": 101850,
+      "activo": true
+    },
+    {
+      "sku": "1000163",
+      "nombre": "PITO CROMADO GRANDE MEK",
+      "marca": "MEK",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 6
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1000163.png",
+      "imagen_size": 42034,
+      "activo": true
+    },
+    {
+      "sku": "1001582",
+      "nombre": "PITO PLATO PEQ 12V UNIVERSAL",
+      "marca": "MEK",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 5.5
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1001582.png",
+      "imagen_size": 29883,
       "activo": true
     },
     {
@@ -32418,6 +33012,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100130.png",
       "imagen_size": 33366,
+      "activo": true
+    },
+    {
+      "sku": "1001283",
+      "nombre": "PRENSA CLUTCH COMPLETA  4T5D CG125-CG150 73 DIENTES",
+      "marca": "MEK",
+      "categoria": "EMBRAGUE",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 45
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1001283.jpg",
+      "imagen_size": 489856,
       "activo": true
     },
     {
@@ -33825,24 +34437,6 @@
       "activo": true
     },
     {
-      "sku": "741540188614",
-      "nombre": "RELOJ ASPIROMETRO FREEDOM FIRE",
-      "marca": "VINI",
-      "categoria": "MISELANEA",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 30
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188614.png",
-      "imagen_size": 109517,
-      "activo": true
-    },
-    {
       "sku": "1004766",
       "nombre": "RESORTE PATA FRENO  CG125 HJ125-7 FIRE150",
       "marca": "MEK",
@@ -34956,6 +35550,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540190012.png",
       "imagen_size": 108139,
+      "activo": true
+    },
+    {
+      "sku": "2000018",
+      "nombre": "RIN DELANTERO GN150  1.60X18/FIRE125/ MOTO  CHINA 125-150",
+      "marca": "MEK",
+      "categoria": "MISELANEA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 90
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/2000018.jpg",
+      "imagen_size": 245920,
       "activo": true
     },
     {
@@ -36417,6 +37029,24 @@
       "activo": true
     },
     {
+      "sku": "2000007",
+      "nombre": "STOP TRASERO GN125 MEK",
+      "marca": "MEK",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 16.75
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/2000007.png",
+      "imagen_size": 41034,
+      "activo": true
+    },
+    {
       "sku": "1005850",
       "nombre": "STOP TRASERO LED  UNIVERSAL",
       "marca": "MEK",
@@ -36615,6 +37245,24 @@
       "activo": true
     },
     {
+      "sku": "1000998",
+      "nombre": "SWITCH ARRANQUE RH BROSS CHINA TODO TERRENO",
+      "marca": "MEK",
+      "categoria": "ELECTRICOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 5.75
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1000998.jpg",
+      "imagen_size": 156833,
+      "activo": true
+    },
+    {
       "sku": "1003309-1",
       "nombre": "SWITCH ARRANQUE RH CG125-CG150",
       "marca": "MEK",
@@ -36642,7 +37290,7 @@
       "precios": {
         "publico": 8
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -38037,6 +38685,24 @@
       "activo": true
     },
     {
+      "sku": "1002583",
+      "nombre": "TAPON DRENAJE ACEITE CRZ250",
+      "marca": "MEK",
+      "categoria": "MISELANEA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "741540100122",
       "nombre": "TAPON DRENAJE VALVU-ACEITE GY200",
       "marca": "VINI",
@@ -38106,6 +38772,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1000547.jpg",
       "imagen_size": 251143,
+      "activo": true
+    },
+    {
+      "sku": "1000551",
+      "nombre": "TAPON TANQUE COMBUSTIBLE CG125/150",
+      "marca": "MEK",
+      "categoria": "REPUESTOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 8
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1000551.jpg",
+      "imagen_size": 501074,
       "activo": true
     },
     {
@@ -39180,7 +39864,7 @@
       "precios": {
         "publico": 1.5
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -39234,7 +39918,7 @@
       "precios": {
         "publico": 4.75
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -90291,24 +90975,6 @@
       "activo": true
     },
     {
-      "sku": "2000022",
-      "nombre": "MOTOS GN CHULON Conductor STD (3M)",
-      "marca": "MEK",
-      "categoria": "CABLES",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "1005825",
       "nombre": "Kit Amortiguador Aire GAS",
       "marca": "MEK",
@@ -92142,24 +92808,6 @@
       "disponibilidad": "a_pedido",
       "imagen": "",
       "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "1004303",
-      "nombre": "BOBINA MAGNETO GN125 GXT200",
-      "marca": "MEK",
-      "categoria": "MOTOR",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "imagenes/1004303.png",
-      "imagen_size": 43013,
       "activo": true
     },
     {
@@ -102114,42 +102762,6 @@
       "disponibilidad": "a_pedido",
       "imagen": "imagenes/LA1B-1540-21.png",
       "imagen_size": 77335,
-      "activo": true
-    },
-    {
-      "sku": "LA1A-3901-22",
-      "nombre": "LLANTA AXUS 80/90-17 AX6138 TL 50P REFORZADA 419Lbs",
-      "marca": "AXUS",
-      "categoria": "LLANTAS",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "imagenes/LA1A-3901-22.png",
-      "imagen_size": 96619,
-      "activo": true
-    },
-    {
-      "sku": "LA1A-0905-22",
-      "nombre": "LLANTA AXUS 90/90-17 LISA AX1155 56P TL REFORZADA",
-      "marca": "AXUS",
-      "categoria": "LLANTAS",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "imagenes/LA1A-0905-22.png",
-      "imagen_size": 89710,
       "activo": true
     },
     {
