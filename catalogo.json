@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T09:08:07.422Z",
-  "count": 5723,
+  "generated_at": "2026-12-04T21:26:34.206Z",
+  "count": 5720,
   "productos": [
     {
       "sku": "104105",
@@ -5026,13 +5026,13 @@
     },
     {
       "sku": "741540188004",
-      "nombre": "CABLE CLUTCH FZ16-2.0-CR5 VINI(FL)",
+      "nombre": "CABLE CLUTCH FZ16-2.0-3.0-CR5 VINI(FL)",
       "marca": "VINI",
       "categoria": "CABLES",
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 3.75
+        "publico": 9
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -8157,24 +8157,6 @@
       "activo": true
     },
     {
-      "sku": "741540188511",
-      "nombre": "CARBURADOR HUNK 150/CBF 150 VINI(FL)",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 95.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188511.png",
-      "imagen_size": 115538,
-      "activo": true
-    },
-    {
       "sku": "741540190683",
       "nombre": "CARBURADOR PULSAR 125NS VINI",
       "marca": "VINI",
@@ -10890,24 +10872,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540190922.png",
       "imagen_size": 86951,
-      "activo": true
-    },
-    {
-      "sku": "741540100585",
-      "nombre": "CATARINA Y PIÑON APACHE 160-180",
-      "marca": "VINI",
-      "categoria": "KIT TRACCION",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 18
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540100585.png",
-      "imagen_size": 89484,
       "activo": true
     },
     {
@@ -14331,24 +14295,6 @@
       "activo": true
     },
     {
-      "sku": "2000031",
-      "nombre": "DISCO FRENO DELANTERO HERO HUNK 150",
-      "marca": "MOTUL",
-      "categoria": "FRENOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 30
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "1000364",
       "nombre": "DISCO FRENO DELANTERO NAGA2002016 COBRA 125 CR2",
       "marca": "MEK",
@@ -17274,7 +17220,7 @@
       "precios": {
         "publico": 7
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -22278,7 +22224,7 @@
       "precios": {
         "publico": 12
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -30882,7 +30828,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -31584,7 +31530,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
