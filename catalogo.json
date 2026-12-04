@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T15:45:42.717Z",
-  "count": 5726,
+  "generated_at": "2026-12-04T09:08:07.422Z",
+  "count": 5723,
   "productos": [
     {
       "sku": "104105",
@@ -1836,24 +1836,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1005274.png",
       "imagen_size": 8469,
-      "activo": true
-    },
-    {
-      "sku": "1005273",
-      "nombre": "BAQUELITA TODOTERRENO AKT200TT",
-      "marca": "MEK",
-      "categoria": "MISELANEA",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 3
-      },
-      "stock_status": "in_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1005273.png",
-      "imagen_size": 8254,
       "activo": true
     },
     {
@@ -4386,7 +4368,7 @@
       "precios": {
         "publico": 6
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -5250,7 +5232,7 @@
       "precios": {
         "publico": 3.75
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -5286,7 +5268,7 @@
       "precios": {
         "publico": 6
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -13728,7 +13710,7 @@
       "precios": {
         "publico": 27
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -15024,7 +15006,7 @@
       "precios": {
         "publico": 6.25
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -16779,24 +16761,6 @@
       "activo": true
     },
     {
-      "sku": "741540188906",
-      "nombre": "FAJA TRANSMISSION NAVI 110",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 20
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188906.png",
-      "imagen_size": 46688,
-      "activo": true
-    },
-    {
       "sku": "741540189602",
       "nombre": "FAJA TRANSMISSION NOVA 115",
       "marca": "VINI",
@@ -18255,24 +18219,6 @@
       "activo": true
     },
     {
-      "sku": "741540189671",
-      "nombre": "FILTRO SUCCION INVICTA 150 VINI",
-      "marca": "VINI",
-      "categoria": "FILTROS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 10.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189671.png",
-      "imagen_size": 50128,
-      "activo": true
-    },
-    {
       "sku": "1006444",
       "nombre": "FLASH VIA MEK PRO GY6 125/150 TODOTERRENO",
       "marca": "MEK",
@@ -18298,7 +18244,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 4
+        "publico": 5
       },
       "stock_status": "in_stock",
       "disponible": true,
@@ -26452,7 +26398,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 56
+        "publico": 60
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -39952,7 +39898,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 0
+        "publico": 25
       },
       "stock_status": "low_stock",
       "disponible": true,

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T15:45:42.723Z",
+  "generated_at": "2026-12-04T09:08:07.428Z",
   "note": "Precios mayoristas. Archivo INTERNO del sync. Servido SOLO por /api/catalogo/mayorista tras validar sesión. Bloqueado al público directo por functions/_sync/[[path]].js.",
-  "count": 2232,
+  "count": 2229,
   "precios": {
     "20705": {
       "taller": 16,
@@ -1250,10 +1250,6 @@
     "1005272": {
       "taller": 0.75,
       "distribuidor": 0.4
-    },
-    "1005273": {
-      "taller": 1.35,
-      "distribuidor": 1.15
     },
     "1005274": {
       "taller": 1.5,
@@ -3288,8 +3284,8 @@
       "distribuidor": 30.75
     },
     "741540188247": {
-      "taller": 21,
-      "distribuidor": 19
+      "taller": 22,
+      "distribuidor": 20
     },
     "741540100264": {
       "taller": 54.75,
@@ -4328,8 +4324,8 @@
       "distribuidor": 12.75
     },
     "741540188341": {
-      "taller": 14,
-      "distribuidor": 12
+      "taller": 19.75,
+      "distribuidor": 17
     },
     "741540190481": {
       "taller": 7,
@@ -4875,10 +4871,6 @@
       "taller": 21,
       "distribuidor": 18
     },
-    "741540188906": {
-      "taller": 13,
-      "distribuidor": 11.25
-    },
     "741540189602": {
       "taller": 13.75,
       "distribuidor": 11.5
@@ -5135,13 +5127,9 @@
       "taller": 0.75,
       "distribuidor": 0.5
     },
-    "741540189671": {
-      "taller": 9,
-      "distribuidor": 7.5
-    },
     "741540187901": {
-      "taller": 2,
-      "distribuidor": 1.75
+      "taller": 2.9,
+      "distribuidor": 2.5
     },
     "741540190422": {
       "taller": 3.5,
@@ -8917,7 +8905,7 @@
     },
     "REVEL-0422000-0030": {
       "taller": 18,
-      "distribuidor": 0
+      "distribuidor": 16.5
     },
     "HRO-VISOR-3480-SM": {
       "taller": 11.5,
