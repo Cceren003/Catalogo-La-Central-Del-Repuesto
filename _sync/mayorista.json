@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T21:26:34.211Z",
+  "generated_at": "2026-12-05T21:14:41.226Z",
   "note": "Precios mayoristas. Archivo INTERNO del sync. Servido SOLO por /api/catalogo/mayorista tras validar sesión. Bloqueado al público directo por functions/_sync/[[path]].js.",
-  "count": 2226,
+  "count": 2221,
   "precios": {
     "20705": {
       "taller": 16,
@@ -1240,8 +1240,8 @@
       "distribuidor": 12.75
     },
     "1005258": {
-      "taller": 44.75,
-      "distribuidor": 38
+      "taller": 49.25,
+      "distribuidor": 44
     },
     "1005263": {
       "taller": 4.25,
@@ -5204,8 +5204,8 @@
       "distribuidor": 7.25
     },
     "741540100263": {
-      "taller": 8.25,
-      "distribuidor": 7
+      "taller": 9,
+      "distribuidor": 7.5
     },
     "741540188948": {
       "taller": 13,
@@ -5332,10 +5332,6 @@
       "distribuidor": 3.5
     },
     "741540189759": {
-      "taller": 4.25,
-      "distribuidor": 3.5
-    },
-    "741540189760": {
       "taller": 4.25,
       "distribuidor": 3.5
     },
@@ -5630,10 +5626,6 @@
     "WD011": {
       "taller": 8,
       "distribuidor": 6.75
-    },
-    "WD014": {
-      "taller": 6,
-      "distribuidor": 4.75
     },
     "WD013": {
       "taller": 6.25,
@@ -6507,10 +6499,6 @@
       "taller": 21,
       "distribuidor": 19.75
     },
-    "LA1A-1332-22": {
-      "taller": 32,
-      "distribuidor": 30
-    },
     "LA1A-3603-22": {
       "taller": 35,
       "distribuidor": 32.75
@@ -6554,14 +6542,6 @@
     "LA1A-3602-22": {
       "taller": 37.25,
       "distribuidor": 35
-    },
-    "LA1A-3901-22": {
-      "taller": 20.5,
-      "distribuidor": 19.25
-    },
-    "LA1A-3705-22": {
-      "taller": 33,
-      "distribuidor": 31
     },
     "LA1A-0905-22": {
       "taller": 23.5,
