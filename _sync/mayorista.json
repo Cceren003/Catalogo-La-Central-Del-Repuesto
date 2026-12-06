@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:14:41.226Z",
+  "generated_at": "2026-12-06T21:10:58.857Z",
   "note": "Precios mayoristas. Archivo INTERNO del sync. Servido SOLO por /api/catalogo/mayorista tras validar sesión. Bloqueado al público directo por functions/_sync/[[path]].js.",
   "count": 2221,
   "precios": {
