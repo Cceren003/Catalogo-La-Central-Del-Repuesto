@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T21:10:58.850Z",
-  "count": 5715,
+  "generated_at": "2026-12-08T02:53:41.580Z",
+  "count": 5710,
   "productos": [
     {
       "sku": "104105",
@@ -12,7 +12,7 @@
       "precios": {
         "publico": 20
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -2118,7 +2118,7 @@
       "precios": {
         "publico": 28.5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -5340,7 +5340,7 @@
       "precios": {
         "publico": 7
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -7578,24 +7578,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540190526.png",
       "imagen_size": 127526,
-      "activo": true
-    },
-    {
-      "sku": "741540190571",
-      "nombre": "CALIPER FRENO DELANTERO CR150/CG125/R2-250",
-      "marca": "VINI",
-      "categoria": "FRENOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 35
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540190571.png",
-      "imagen_size": 111498,
       "activo": true
     },
     {
@@ -13017,24 +12999,6 @@
       "activo": true
     },
     {
-      "sku": "741540125301",
-      "nombre": "CLUTCH AUTOMATICO GY6 TRASERO VINI(RC)",
-      "marca": "VINI",
-      "categoria": "EMBRAGUE",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 70.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540125301.png",
-      "imagen_size": 82393,
-      "activo": true
-    },
-    {
       "sku": "741540189900",
       "nombre": "CLUTCH AUTOMATICO TRASERO NAVI 110 VINI",
       "marca": "VINI",
@@ -16938,24 +16902,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100148.png",
       "imagen_size": 69435,
-      "activo": true
-    },
-    {
-      "sku": "741540188509",
-      "nombre": "FILTRO ACEITE TORITO RE225 VINI(RC)",
-      "marca": "VINI",
-      "categoria": "FILTROS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 6
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188509.png",
-      "imagen_size": 100298,
       "activo": true
     },
     {
@@ -21936,7 +21882,7 @@
       "precios": {
         "publico": 10
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -24006,7 +23952,7 @@
       "precios": {
         "publico": 8.75
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -25984,7 +25930,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 44
+        "publico": 52
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -28181,24 +28127,6 @@
       "empaque": "1*1",
       "precios": {
         "publico": 4
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "LB1A-0001-10",
-      "nombre": "NEUMATICO AXUS 120-80-18 - 460-18",
-      "marca": "AXUS",
-      "categoria": "LLANTAS Y TUBOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 6
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -39258,24 +39186,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1005829.png",
       "imagen_size": 47870,
-      "activo": true
-    },
-    {
-      "sku": "1002121",
-      "nombre": "USB PARA MOTOCICLETA UNIVERSAL",
-      "marca": "MEK",
-      "categoria": "MISELANEA",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 6.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1002121.png",
-      "imagen_size": 18407,
       "activo": true
     },
     {
