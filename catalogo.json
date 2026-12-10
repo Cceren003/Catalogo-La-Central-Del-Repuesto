@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T23:59:22.034Z",
-  "count": 5706,
+  "generated_at": "2026-12-10T04:00:43.803Z",
+  "count": 5702,
   "productos": [
     {
       "sku": "104105",
@@ -8247,24 +8247,6 @@
       "activo": true
     },
     {
-      "sku": "741540100264",
-      "nombre": "CARBURADOR YBR125 VINI(FL)",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 67
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540100264.png",
-      "imagen_size": 100774,
-      "activo": true
-    },
-    {
       "sku": "1005933",
       "nombre": "CARETA CON BASE FRONTAL NEGRA  TODOTERRENO",
       "marca": "MEK",
@@ -13773,24 +13755,6 @@
       "activo": true
     },
     {
-      "sku": "741540189140",
-      "nombre": "DISCO CLUTCH SET NAGA200 / CR2",
-      "marca": "VINI",
-      "categoria": "EMBRAGUE",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 10
-      },
-      "stock_status": "in_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189140.png",
-      "imagen_size": 226625,
-      "activo": true
-    },
-    {
       "sku": "741540188186",
       "nombre": "DISCO CLUTCH SET PULSAR 135 ( 4 1) VINI(FL)",
       "marca": "VINI",
@@ -18336,7 +18300,7 @@
       "precios": {
         "publico": 4.75
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -21492,24 +21456,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1000762.jpg",
       "imagen_size": 264554,
-      "activo": true
-    },
-    {
-      "sku": "CK011",
-      "nombre": "KIT CILINDRO COMPLETO DAWN 150 / ECO 150 / HUNK 150 / DAYUN 150 CB 150 INVICTA, CADENILLA PIN 14",
-      "marca": "NRP",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 75.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/CK011.jpg",
-      "imagen_size": 11159,
       "activo": true
     },
     {
@@ -39780,24 +39726,6 @@
       "disponibilidad": "inmediato",
       "imagen": "",
       "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "1002418",
-      "nombre": "ZAPATA GN 125",
-      "marca": "MEK",
-      "categoria": "FRENOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 5.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1002418.jpg",
-      "imagen_size": 344174,
       "activo": true
     },
     {

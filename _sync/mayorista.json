@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T23:59:22.041Z",
+  "generated_at": "2026-12-10T04:00:43.809Z",
   "note": "Precios mayoristas. Archivo INTERNO del sync. Servido SOLO por /api/catalogo/mayorista tras validar sesión. Bloqueado al público directo por functions/_sync/[[path]].js.",
-  "count": 2212,
+  "count": 2208,
   "precios": {
     "20705": {
       "taller": 16,
@@ -582,10 +582,6 @@
     "1002412": {
       "taller": 1.5,
       "distribuidor": 1
-    },
-    "1002418": {
-      "taller": 4.25,
-      "distribuidor": 3.75
     },
     "1002423": {
       "taller": 7,
@@ -3263,10 +3259,6 @@
       "taller": 22,
       "distribuidor": 20
     },
-    "741540100264": {
-      "taller": 54.75,
-      "distribuidor": 46.5
-    },
     "RFF207RGL": {
       "taller": 55.75,
       "distribuidor": 52.25
@@ -4330,10 +4322,6 @@
     "741540188185": {
       "taller": 9.5,
       "distribuidor": 8.25
-    },
-    "741540189140": {
-      "taller": 6,
-      "distribuidor": 5
     },
     "741540188186": {
       "taller": 9,
@@ -5722,10 +5710,6 @@
     "CK008": {
       "taller": 63.5,
       "distribuidor": 54
-    },
-    "CK011": {
-      "taller": 62,
-      "distribuidor": 52.75
     },
     "CK007": {
       "taller": 87,
