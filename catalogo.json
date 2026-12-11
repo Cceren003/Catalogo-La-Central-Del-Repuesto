@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T04:00:43.803Z",
-  "count": 5702,
+  "generated_at": "2026-12-11T06:30:05.611Z",
+  "count": 5699,
   "productos": [
     {
       "sku": "104105",
@@ -1974,7 +1974,7 @@
       "precios": {
         "publico": 28
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -11865,24 +11865,6 @@
       "activo": true
     },
     {
-      "sku": "741540188286",
-      "nombre": "CENTRO CLUTCH YBR125",
-      "marca": "VINI",
-      "categoria": "EMBRAGUE",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 31
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188286.png",
-      "imagen_size": 150439,
-      "activo": true
-    },
-    {
       "sku": "741540189406",
       "nombre": "CIGUEÑAL AVATAR 200-DSR200 PIN16 VINI(FL)",
       "marca": "VINI",
@@ -18543,24 +18525,6 @@
       "activo": true
     },
     {
-      "sku": "1005523",
-      "nombre": "GUARDAFANGO DELANTERO NEGRO CR1",
-      "marca": "MEK",
-      "categoria": "MISELANEA",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 17.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1005523.png",
-      "imagen_size": 18009,
-      "activo": true
-    },
-    {
       "sku": "1006325",
       "nombre": "GUARDAFANGO DELANTERO NEGRO HONDA NAVI 110",
       "marca": "MEK",
@@ -23940,24 +23904,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/FOS005.jpg",
       "imagen_size": 9696,
-      "activo": true
-    },
-    {
-      "sku": "FOS010",
-      "nombre": "KIT RETENEDOR BARRA 41X53X8",
-      "marca": "NRP",
-      "categoria": "SELLO BARRA",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 7
-      },
-      "stock_status": "in_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/FOS010.jpg",
-      "imagen_size": 5082,
       "activo": true
     },
     {
@@ -30180,7 +30126,7 @@
       "precios": {
         "publico": 11
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
