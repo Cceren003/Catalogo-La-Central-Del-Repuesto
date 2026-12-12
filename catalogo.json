@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T06:30:05.611Z",
-  "count": 5699,
+  "generated_at": "2026-12-12T06:27:29.819Z",
+  "count": 5695,
   "productos": [
     {
       "sku": "104105",
@@ -1524,7 +1524,7 @@
       "precios": {
         "publico": 4
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -2118,7 +2118,7 @@
       "precios": {
         "publico": 28
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -12423,24 +12423,6 @@
       "activo": true
     },
     {
-      "sku": "741540190194",
-      "nombre": "CILINDRO COMPLETO GLAMOUR 125",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 95
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540190194.png",
-      "imagen_size": 150008,
-      "activo": true
-    },
-    {
       "sku": "741540100240",
       "nombre": "CILINDRO COMPLETO GN125H VINI",
       "marca": "VINI",
@@ -16002,24 +15984,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540188675.png",
       "imagen_size": 39289,
-      "activo": true
-    },
-    {
-      "sku": "741540165229",
-      "nombre": "ESPEJO SET 10MM (11139-063-001) VINI RH-RH(FL)",
-      "marca": "VINI",
-      "categoria": "ESPEJOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 7
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540165229.png",
-      "imagen_size": 70921,
       "activo": true
     },
     {
@@ -21423,6 +21387,24 @@
       "activo": true
     },
     {
+      "sku": "CK011",
+      "nombre": "KIT CILINDRO COMPLETO DAWN 150 / ECO 150 / HUNK 150 / DAYUN 150 CB 150 INVICTA, CADENILLA PIN 14",
+      "marca": "NRP",
+      "categoria": "MOTOR",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 75.75
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/CK011.jpg",
+      "imagen_size": 11159,
+      "activo": true
+    },
+    {
       "sku": "CK007",
       "nombre": "KIT CILINDRO COMPLETO FZN 150 DA (FZS 3.0 / FZ 2.0)",
       "marca": "NRP",
@@ -23914,7 +23896,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 3.5
+        "publico": 10
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -25833,24 +25815,6 @@
       "activo": true
     },
     {
-      "sku": "LA1A-0703-22",
-      "nombre": "LLANTA AXUS 275-18 LISA AX4418 REFORZADA",
-      "marca": "AXUS",
-      "categoria": "LLANTAS Y TUBOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 33.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/LA1A-0703-22.png",
-      "imagen_size": 84066,
-      "activo": true
-    },
-    {
       "sku": "LA1A-0902-22",
       "nombre": "LLANTA AXUS 300-18 LISA AX1155 6PR TL TUBULAR",
       "marca": "AXUS",
@@ -27558,24 +27522,6 @@
       "disponibilidad": "inmediato",
       "imagen": "",
       "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "741540189658",
-      "nombre": "MOTOR ARRANQUE DRACO 250-FIRE 150, 10 DIENTES",
-      "marca": "VINI",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 62
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189658.png",
-      "imagen_size": 95878,
       "activo": true
     },
     {
@@ -33966,24 +33912,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189131.png",
       "imagen_size": 116689,
-      "activo": true
-    },
-    {
-      "sku": "741540190478",
-      "nombre": "RELOJ ASPIROMETRO FIRE 125 NEW",
-      "marca": "VINI",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 60.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540190478.png",
-      "imagen_size": 131845,
       "activo": true
     },
     {
