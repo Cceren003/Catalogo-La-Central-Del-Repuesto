@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T06:27:29.819Z",
-  "count": 5695,
+  "generated_at": "2026-12-13T05:08:42.961Z",
+  "count": 5692,
   "productos": [
     {
       "sku": "104105",
@@ -1938,7 +1938,7 @@
       "precios": {
         "publico": 25
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -1974,7 +1974,7 @@
       "precios": {
         "publico": 28
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -2082,7 +2082,7 @@
       "precios": {
         "publico": 26
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -5880,7 +5880,7 @@
       "precios": {
         "publico": 6
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -6840,24 +6840,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100813.png",
       "imagen_size": 138877,
-      "activo": true
-    },
-    {
-      "sku": "1006530",
-      "nombre": "CADENA TRACCION DORADA MEK 520H-120L REFORZADA",
-      "marca": "MEK",
-      "categoria": "KIT TRACCION",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 14.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
       "activo": true
     },
     {
@@ -8013,42 +7995,6 @@
       "activo": true
     },
     {
-      "sku": "1003034",
-      "nombre": "CARBURADOR GN125 APACHE 160-180",
-      "marca": "MEK",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 48
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1003034.jpg",
-      "imagen_size": 14913,
-      "activo": true
-    },
-    {
-      "sku": "1003575",
-      "nombre": "CARBURADOR GY6 125SCOOTER",
-      "marca": "MEK",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 49.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1003575.jpg",
-      "imagen_size": 356637,
-      "activo": true
-    },
-    {
       "sku": "1002590",
       "nombre": "CARBURADOR GY6 150 SCOOTER",
       "marca": "MEK",
@@ -8319,6 +8265,24 @@
       "activo": true
     },
     {
+      "sku": "HRO-506-CH",
+      "nombre": "CASCO CERTIFICADO HRO 506 CHAMPION",
+      "marca": "VINI",
+      "categoria": "CASCOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 68
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "HRO-3480-DOT",
       "nombre": "CASCO CERTIFICADO HRO DOT 3480",
       "marca": "HRO",
@@ -8327,6 +8291,24 @@
       "empaque": "1*1",
       "precios": {
         "publico": 75.25
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
+      "sku": "HRO-3480-SOLID",
+      "nombre": "CASCO CERTIFICADO HRO DOT 3480 SOLID",
+      "marca": "HRO",
+      "categoria": "CASCOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 60.75
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -9054,24 +9036,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/RS105.jpg",
       "imagen_size": 9198,
-      "activo": true
-    },
-    {
-      "sku": "RS034",
-      "nombre": "CATARINA 41T EX 400G NINJA",
-      "marca": "NRP",
-      "categoria": "CATARINAS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 14.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/RS034.jpg",
-      "imagen_size": 9864,
       "activo": true
     },
     {
@@ -13071,24 +13035,6 @@
       "activo": true
     },
     {
-      "sku": "1003089",
-      "nombre": "CLUTCH TRASERO COMPLETO GY6",
-      "marca": "MEK",
-      "categoria": "REPUESTOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 35.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1003089.jpg",
-      "imagen_size": 317169,
-      "activo": true
-    },
-    {
       "sku": "741540190570",
       "nombre": "CONECTOR CUADRADO PARA CDI CG200",
       "marca": "VINI",
@@ -13716,6 +13662,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540188185.png",
       "imagen_size": 211664,
+      "activo": true
+    },
+    {
+      "sku": "741540189140",
+      "nombre": "DISCO CLUTCH SET NAGA200 / CR2",
+      "marca": "VINI",
+      "categoria": "EMBRAGUE",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 10
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540189140.png",
+      "imagen_size": 226625,
       "activo": true
     },
     {
@@ -17292,7 +17256,7 @@
       "precios": {
         "publico": 9
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -17388,24 +17352,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189965.jpg",
       "imagen_size": 9380,
-      "activo": true
-    },
-    {
-      "sku": "RMFIL-170100-0003",
-      "nombre": "FILTRO AIRE NEW R1-200",
-      "marca": "KATANA",
-      "categoria": "FILTROS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 14.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
       "activo": true
     },
     {
@@ -19152,6 +19098,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189766.png",
       "imagen_size": 80760,
+      "activo": true
+    },
+    {
+      "sku": "741540189770",
+      "nombre": "HERRAMIENTA CUBO TALADRO 14MM",
+      "marca": "VINI",
+      "categoria": "HERRAMIENTA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 7.5
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540189770.png",
+      "imagen_size": 71014,
       "activo": true
     },
     {
@@ -24114,7 +24078,7 @@
       "precios": {
         "publico": 12
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -27669,24 +27633,6 @@
       "activo": true
     },
     {
-      "sku": "741540188193",
-      "nombre": "MOTOR ARRANQUE HUNK 150/INVICTA150",
-      "marca": "VINI",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 48.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188193.png",
-      "imagen_size": 71405,
-      "activo": true
-    },
-    {
       "sku": "SM029",
       "nombre": "MOTOR ARRANQUE MOTO CHINA 150-200-FORZA 150-NAGA 200 VOLT",
       "marca": "NRP",
@@ -28350,6 +28296,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540188799.png",
       "imagen_size": 156616,
+      "activo": true
+    },
+    {
+      "sku": "741540188926",
+      "nombre": "PASTILLA FRENO CRB250R / CR4 8MM / CYCLONE150 / SERPENTO TORNADO250",
+      "marca": "VINI",
+      "categoria": "PASTILLA DE FRENO",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 7
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/741540188926.png",
+      "imagen_size": 66026,
       "activo": true
     },
     {
@@ -29028,7 +28992,7 @@
       "precios": {
         "publico": 6
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -34858,9 +34822,9 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 4
+        "publico": 6
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -56165,24 +56129,6 @@
     {
       "sku": "HRO-518-SOLID",
       "nombre": "CASCO CERTFICADO HRO 518 DOT SOLID",
-      "marca": "VINI",
-      "categoria": "CASCOS",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "HRO-506-CH",
-      "nombre": "CASCO CERTIFICADO HRO 506 CH",
       "marca": "VINI",
       "categoria": "CASCOS",
       "presentacion": "UND",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T06:27:29.821Z",
+  "generated_at": "2026-12-13T05:08:42.963Z",
   "note": "Mapping SKU→proveedor. Archivo INTERNO del sync. Bloqueado al público por functions/_sync/[[path]].js.",
-  "count": 3494,
+  "count": 3493,
   "providers": {
     "4578": "VINI",
     "4772": "VINI",
@@ -1648,7 +1648,6 @@
     "741540188250": "VINI",
     "7415401893231": "VINI",
     "HRO-518-SOLID": "VINI",
-    "HRO-506-CH": "VINI",
     "HRO-506-SL": "VINI",
     "3400-HRO-SOLID": "VINI",
     "HRO-511-SOLID": "VINI",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T06:27:29.825Z",
+  "generated_at": "2026-12-13T05:08:42.966Z",
   "note": "Precios mayoristas. Archivo INTERNO del sync. Servido SOLO por /api/catalogo/mayorista tras validar sesión. Bloqueado al público directo por functions/_sync/[[path]].js.",
-  "count": 2201,
+  "count": 2199,
   "precios": {
     "20705": {
       "taller": 16,
@@ -775,10 +775,6 @@
       "taller": 0.75,
       "distribuidor": 0.4
     },
-    "1003034": {
-      "taller": 32,
-      "distribuidor": 27
-    },
     "1003036": {
       "taller": 7,
       "distribuidor": 6
@@ -794,10 +790,6 @@
     "1003051": {
       "taller": 12,
       "distribuidor": 10.25
-    },
-    "1003089": {
-      "taller": 29,
-      "distribuidor": 24.75
     },
     "1003097": {
       "taller": 7.5,
@@ -966,10 +958,6 @@
     "1003573": {
       "taller": 16,
       "distribuidor": 14
-    },
-    "1003575": {
-      "taller": 31.5,
-      "distribuidor": 26.75
     },
     "1003577": {
       "taller": 3,
@@ -1634,10 +1622,6 @@
     "1006512": {
       "taller": 8.5,
       "distribuidor": 7.5
-    },
-    "1006530": {
-      "taller": 13,
-      "distribuidor": 12.25
     },
     "1006531": {
       "taller": 7,
@@ -3263,9 +3247,17 @@
       "taller": 56,
       "distribuidor": 52.5
     },
+    "HRO-506-CH": {
+      "taller": 58.5,
+      "distribuidor": 55
+    },
     "HRO-3480-DOT": {
       "taller": 69,
       "distribuidor": 64.75
+    },
+    "HRO-3480-SOLID": {
+      "taller": 55.75,
+      "distribuidor": 52.25
     },
     "HRO-511-DECAL": {
       "taller": 50,
@@ -3406,10 +3398,6 @@
     "RS105": {
       "taller": 9.25,
       "distribuidor": 7.75
-    },
-    "RS034": {
-      "taller": 11.75,
-      "distribuidor": 10
     },
     "RS059": {
       "taller": 10,
@@ -4311,6 +4299,10 @@
       "taller": 9.5,
       "distribuidor": 8.25
     },
+    "741540189140": {
+      "taller": 6,
+      "distribuidor": 5
+    },
     "741540188186": {
       "taller": 9,
       "distribuidor": 7.75
@@ -4959,10 +4951,6 @@
       "taller": 7,
       "distribuidor": 6
     },
-    "RMFIL-170100-0003": {
-      "taller": 11.75,
-      "distribuidor": 10
-    },
     "741540189539": {
       "taller": 7.5,
       "distribuidor": 6.5
@@ -5258,6 +5246,10 @@
     "741540189766": {
       "taller": 6,
       "distribuidor": 5
+    },
+    "741540189770": {
+      "taller": 6.25,
+      "distribuidor": 5.25
     },
     "741540189755": {
       "taller": 10,
@@ -6763,10 +6755,6 @@
       "taller": 38.25,
       "distribuidor": 32.5
     },
-    "741540188193": {
-      "taller": 39.75,
-      "distribuidor": 33.75
-    },
     "SM029": {
       "taller": 29,
       "distribuidor": 24.75
@@ -6878,6 +6866,10 @@
     "741540188799": {
       "taller": 3,
       "distribuidor": 2.5
+    },
+    "741540188926": {
+      "taller": 3.25,
+      "distribuidor": 2.75
     },
     "741540188488": {
       "taller": 3,
@@ -8092,8 +8084,8 @@
       "distribuidor": 2.5
     },
     "741540100798": {
-      "taller": 2,
-      "distribuidor": 1.5
+      "taller": 2.75,
+      "distribuidor": 2.35
     },
     "FOS016": {
       "taller": 2.75,
