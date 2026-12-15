@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T04:19:06.890Z",
-  "count": 5692,
+  "generated_at": "2026-12-15T10:42:36.282Z",
+  "count": 5681,
   "productos": [
     {
       "sku": "104105",
@@ -48,25 +48,7 @@
       "precios": {
         "publico": 12
       },
-      "stock_status": "in_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "LM120108",
-      "nombre": "ACEITE MOTUL 10W40 7100 FULL SINTETICO",
-      "marca": "MOTUL",
-      "categoria": "ACEITES",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 20
-      },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -1974,7 +1956,7 @@
       "precios": {
         "publico": 28
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -5178,7 +5160,7 @@
       "precios": {
         "publico": 3
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -5196,7 +5178,7 @@
       "precios": {
         "publico": 3.75
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -5232,7 +5214,7 @@
       "precios": {
         "publico": 6
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -5616,24 +5598,6 @@
       "disponibilidad": "inmediato",
       "imagen": "",
       "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "741540188714",
-      "nombre": "CABLE FRENO TRASERO LARGO 1 GY125 VINI(FL)",
-      "marca": "VINI",
-      "categoria": "CABLES",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 7
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188714.png",
-      "imagen_size": 53476,
       "activo": true
     },
     {
@@ -8172,24 +8136,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540188247.png",
       "imagen_size": 78151,
-      "activo": true
-    },
-    {
-      "sku": "1004930",
-      "nombre": "CARBURADOR YBR125 CR4 FALCON250",
-      "marca": "MEK",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 63.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1004930.png",
-      "imagen_size": 36695,
       "activo": true
     },
     {
@@ -21711,24 +21657,6 @@
       "activo": true
     },
     {
-      "sku": "741540190984",
-      "nombre": "KIT CUNA FXR200 / DT200",
-      "marca": "VINI",
-      "categoria": "DIRECCION",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 12
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540190984.png",
-      "imagen_size": 79298,
-      "activo": true
-    },
-    {
       "sku": "BRB005",
       "nombre": "KIT CUNA FZ 16-2.0 / YD 110 CRUX REV / DT 125-175",
       "marca": "NRP",
@@ -26049,24 +25977,6 @@
       "activo": true
     },
     {
-      "sku": "1000536",
-      "nombre": "LLAVIN IGNICION CGL125 GY8 XL200 AKT200T",
-      "marca": "MEK",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 6.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1000536.jpg",
-      "imagen_size": 125217,
-      "activo": true
-    },
-    {
       "sku": "1005494",
       "nombre": "LLAVIN IGNICION CR1 CR1S / CR2",
       "marca": "MEK",
@@ -26262,24 +26172,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100682.png",
       "imagen_size": 86714,
-      "activo": true
-    },
-    {
-      "sku": "741540188107",
-      "nombre": "LODERA TRASERA XR150L / XR125L",
-      "marca": "VINI",
-      "categoria": "REPUESTOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 14
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188107.png",
-      "imagen_size": 75264,
       "activo": true
     },
     {
@@ -29145,24 +29037,6 @@
       "activo": true
     },
     {
-      "sku": "741540189877",
-      "nombre": "PATA ARRANQUE BM150",
-      "marca": "VINI",
-      "categoria": "REPUESTOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 16
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189877.png",
-      "imagen_size": 44339,
-      "activo": true
-    },
-    {
       "sku": "741540188781",
       "nombre": "PATA ARRANQUE BOXER CT100 / PLATINA",
       "marca": "VINI",
@@ -29502,24 +29376,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189167.png",
       "imagen_size": 54832,
-      "activo": true
-    },
-    {
-      "sku": "741540188651",
-      "nombre": "PATA PARQUEO UNI CON ARGOLLA TB-110",
-      "marca": "VINI",
-      "categoria": "REPUESTOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 6
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188651.png",
-      "imagen_size": 67732,
       "activo": true
     },
     {
@@ -30078,24 +29934,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189364.png",
       "imagen_size": 151256,
-      "activo": true
-    },
-    {
-      "sku": "741540189560",
-      "nombre": "PIDE VIA SET FIRE 150",
-      "marca": "VINI",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 11
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189560.png",
-      "imagen_size": 131587,
       "activo": true
     },
     {
@@ -37584,42 +37422,6 @@
       "disponibilidad": "inmediato",
       "imagen": "",
       "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "741540191216",
-      "nombre": "SWITCH LH XBLADE 160 VINI",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 15.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "741540190630",
-      "nombre": "SWITCH LH XTZ125 VINI",
-      "marca": "VINI",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 12.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540190630.png",
-      "imagen_size": 72339,
       "activo": true
     },
     {
