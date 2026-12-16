@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T10:42:36.282Z",
-  "count": 5681,
+  "generated_at": "2026-12-16T06:26:05.467Z",
+  "count": 5668,
   "productos": [
     {
       "sku": "104105",
@@ -84,7 +84,7 @@
       "precios": {
         "publico": 9
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -496,7 +496,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 0
+        "publico": 25
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -1947,42 +1947,6 @@
       "activo": true
     },
     {
-      "sku": "TS12N7-4A",
-      "nombre": "BATERIA DE GEL 12N7-4A TECNOSTAR",
-      "marca": "TECNOSTAR",
-      "categoria": "BATERIAS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 28
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "TS12N7A-3A",
-      "nombre": "BATERIA DE GEL 12N7A-3A TECNOSTAR",
-      "marca": "TECNOSTAR",
-      "categoria": "BATERIAS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 29
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "TS12N7A-4A",
       "nombre": "BATERIA DE GEL 12N7A-4A TECNOSTAR POLOS INVERTIDOS",
       "marca": "TECNOSTAR",
@@ -2028,7 +1992,7 @@
       "precios": {
         "publico": 28
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -2064,7 +2028,7 @@
       "precios": {
         "publico": 26
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -3522,7 +3486,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -6024,7 +5988,7 @@
       "precios": {
         "publico": 3.25
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -10569,24 +10533,6 @@
       "activo": true
     },
     {
-      "sku": "741540189461",
-      "nombre": "CATARINA TRASERA DEFENDER 150 VINI(FL)",
-      "marca": "VINI",
-      "categoria": "CATARINAS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 14
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189461.png",
-      "imagen_size": 125392,
-      "activo": true
-    },
-    {
       "sku": "1002766",
       "nombre": "CATARINA TS185 520H-41T-GTX200-GENESIS GXT200",
       "marca": "MEK",
@@ -11559,24 +11505,6 @@
       "activo": true
     },
     {
-      "sku": "741540189912",
-      "nombre": "CENTRO CLUTCH BOXER BM150",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 27
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189912.png",
-      "imagen_size": 166042,
-      "activo": true
-    },
-    {
       "sku": "741540188280",
       "nombre": "CENTRO CLUTCH CG125/ SL125-3C VINI(FL)",
       "marca": "VINI",
@@ -12546,24 +12474,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100024.png",
       "imagen_size": 82386,
-      "activo": true
-    },
-    {
-      "sku": "741540189706",
-      "nombre": "CILINDRO COMPLETO PULSAR 160NS",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 108
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189706.png",
-      "imagen_size": 86449,
       "activo": true
     },
     {
@@ -16509,24 +16419,6 @@
       "activo": true
     },
     {
-      "sku": "1003111",
-      "nombre": "FILTRO ACEITE GN GXT 200",
-      "marca": "MEK",
-      "categoria": "FILTROS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 3
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1003111.png",
-      "imagen_size": 21580,
-      "activo": true
-    },
-    {
       "sku": "741540100384",
       "nombre": "FILTRO ACEITE PULSAR 135 FZ VINI(RC)",
       "marca": "VINI",
@@ -16887,24 +16779,6 @@
       "activo": true
     },
     {
-      "sku": "741540189185",
-      "nombre": "FILTRO AIRE CBF125 VINI",
-      "marca": "VINI",
-      "categoria": "FILTROS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 7.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189185.png",
-      "imagen_size": 121880,
-      "activo": true
-    },
-    {
       "sku": "1006361",
       "nombre": "FILTRO AIRE CR1 150Z 250Z",
       "marca": "MEK",
@@ -16920,24 +16794,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1006361.png",
       "imagen_size": 51137,
-      "activo": true
-    },
-    {
-      "sku": "741540189687",
-      "nombre": "FILTRO AIRE CR1 VINI(FL)",
-      "marca": "VINI",
-      "categoria": "FILTROS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 7
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189687.png",
-      "imagen_size": 99641,
       "activo": true
     },
     {
@@ -18108,24 +17964,6 @@
       "disponibilidad": "inmediato",
       "imagen": "",
       "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "741540100376",
-      "nombre": "FRICCION CG125 TITAN VINI(FL)",
-      "marca": "VINI",
-      "categoria": "FRICCION",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 7
-      },
-      "stock_status": "in_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540100376.png",
-      "imagen_size": 132076,
       "activo": true
     },
     {
@@ -24969,24 +24807,6 @@
       "activo": true
     },
     {
-      "sku": "741540189554",
-      "nombre": "KIT VALVULA PULSAR 160NS",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 31.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189554.png",
-      "imagen_size": 32371,
-      "activo": true
-    },
-    {
       "sku": "741540100197",
       "nombre": "KIT VALVULA PULSAR 200-220 VINI",
       "marca": "VINI",
@@ -25002,24 +24822,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100197.png",
       "imagen_size": 37279,
-      "activo": true
-    },
-    {
-      "sku": "741540190803",
-      "nombre": "KIT VALVULA PULSAR180 / PULSAR 180UG",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 14.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540190803.png",
-      "imagen_size": 15003,
       "activo": true
     },
     {
@@ -25614,24 +25416,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/LA1A-3603-22.png",
       "imagen_size": 95946,
-      "activo": true
-    },
-    {
-      "sku": "LA1C-3301-22",
-      "nombre": "LLANTA AXUS 130-70-12 LISA AX4484 62J TL",
-      "marca": "AXUS",
-      "categoria": "LLANTAS Y TUBOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 40.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/LA1C-3301-22.png",
-      "imagen_size": 82763,
       "activo": true
     },
     {
@@ -29314,7 +29098,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 0
+        "publico": 16
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -30369,24 +30153,6 @@
       "activo": true
     },
     {
-      "sku": "FS022",
-      "nombre": "PIÑON 15T DEFENDER200/FIRE125/CGL125/XL125/MOTO CHINA/SL 150-9/ASPID125-150/FORZA150/NAGA200",
-      "marca": "NRP",
-      "categoria": "PIÑONES",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 3.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/FS022.jpg",
-      "imagen_size": 8276,
-      "activo": true
-    },
-    {
       "sku": "FS045",
       "nombre": "PIÑON 15T FIRE 125 / HJ 125-7 / MOTO CHINA 125",
       "marca": "NRP",
@@ -30666,7 +30432,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -32250,7 +32016,7 @@
       "precios": {
         "publico": 3
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
