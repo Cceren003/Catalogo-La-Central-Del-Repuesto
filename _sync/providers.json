@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T06:26:05.469Z",
+  "generated_at": "2026-12-16T21:37:50.010Z",
   "note": "Mapping SKU→proveedor. Archivo INTERNO del sync. Bloqueado al público por functions/_sync/[[path]].js.",
-  "count": 3493,
+  "count": 3491,
   "providers": {
     "4578": "VINI",
     "4772": "VINI",
@@ -98,7 +98,6 @@
     "1000807": "MEK",
     "1000808": "MEK",
     "1000812": "MEK",
-    "1000846": "MEK",
     "1000857": "MEK",
     "1000874": "MEK",
     "1000940": "MEK",
@@ -108,7 +107,6 @@
     "1001072": "MEK",
     "1001073": "MEK",
     "1001097": "MEK",
-    "1001107": "MEK",
     "1001111": "MEK",
     "1001149": "MEK",
     "1001151": "MEK",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T06:26:05.467Z",
-  "count": 5668,
+  "generated_at": "2026-12-16T21:37:50.008Z",
+  "count": 5675,
   "productos": [
     {
       "sku": "104105",
@@ -21,24 +21,6 @@
       "activo": true
     },
     {
-      "sku": "LM120106",
-      "nombre": "ACEITE 20W50 SEMISENTETICO 5100 MOTUL",
-      "marca": "MOTUL",
-      "categoria": "ACEITES",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 12
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "LM120103",
       "nombre": "ACEITE MOTUL 10W40 5100 4T SEMI SINTETICO",
       "marca": "MOTUL",
@@ -48,7 +30,7 @@
       "precios": {
         "publico": 12
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -57,8 +39,8 @@
       "activo": true
     },
     {
-      "sku": "LM120104",
-      "nombre": "ACEITE MOTUL 20W50 7100 FULL SINTETICO",
+      "sku": "LM120108",
+      "nombre": "ACEITE MOTUL 10W40 7100 FULL SINTETICO",
       "marca": "MOTUL",
       "categoria": "ACEITES",
       "presentacion": "UNIDAD",
@@ -84,7 +66,25 @@
       "precios": {
         "publico": 9
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
+      "sku": "LM120106",
+      "nombre": "ACEITE MOTUL 20W50 SEMISENTETICO 5100 MOTUL",
+      "marca": "MOTUL",
+      "categoria": "ACEITES",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 12
+      },
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -1800,6 +1800,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1005274.png",
       "imagen_size": 8469,
+      "activo": true
+    },
+    {
+      "sku": "1005273",
+      "nombre": "BAQUELITA TODOTERRENO AKT200TT",
+      "marca": "MEK",
+      "categoria": "MISELANEA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 3
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1005273.png",
+      "imagen_size": 8254,
       "activo": true
     },
     {
@@ -8238,7 +8256,7 @@
       "precios": {
         "publico": 54.5
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -13953,6 +13971,24 @@
       "activo": true
     },
     {
+      "sku": "2000031",
+      "nombre": "DISCO FRENO DELANTERO HERO HUNK 150",
+      "marca": "MOTUL",
+      "categoria": "FRENOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 30
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
       "sku": "1000364",
       "nombre": "DISCO FRENO DELANTERO NAGA2002016 COBRA 125 CR2",
       "marca": "MEK",
@@ -16788,7 +16824,7 @@
       "precios": {
         "publico": 7
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -16932,7 +16968,7 @@
       "precios": {
         "publico": 11
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -17658,6 +17694,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1003329.png",
       "imagen_size": 37516,
+      "activo": true
+    },
+    {
+      "sku": "FC060143",
+      "nombre": "FILTRO DE ACEITE GN 175CC  VARROC 03714",
+      "marca": "VARROC",
+      "categoria": "FILTROS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 3.5
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
       "activo": true
     },
     {
@@ -19314,24 +19368,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189810.png",
       "imagen_size": 51471,
-      "activo": true
-    },
-    {
-      "sku": "741540189797",
-      "nombre": "HERRAMIENTA PALANCA EXTRACTOR",
-      "marca": "VINI",
-      "categoria": "HERRAMIENTA",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189797.png",
-      "imagen_size": 30952,
       "activo": true
     },
     {
@@ -21450,7 +21486,7 @@
       "precios": {
         "publico": 9.25
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -22402,7 +22438,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 9.5
+        "publico": 15
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -25329,6 +25365,24 @@
       "activo": true
     },
     {
+      "sku": "LA1A-2729-22",
+      "nombre": "LLANTA AXUS 110-90-16 LISA P265 6PR TL TUBULAR",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 37.25
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-2729-22.png",
+      "imagen_size": 82660,
+      "activo": true
+    },
+    {
       "sku": "LA1A-3701-22",
       "nombre": "LLANTA AXUS 110-90-17 DOBLE PROPOSITO AX9184 6PR TL TUBULAR",
       "marca": "AXUS",
@@ -25365,6 +25419,24 @@
       "activo": true
     },
     {
+      "sku": "LA1A-2811-22",
+      "nombre": "LLANTA AXUS 110-90-18 DOBLE  PROPOSITO AX923 6PR TL  TUBULAR",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 32
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-2811-22.png",
+      "imagen_size": 111744,
+      "activo": true
+    },
+    {
       "sku": "LA1A-0601-22",
       "nombre": "LLANTA AXUS 110-90-18 LISA AX4453 6PR TL TUBULAR",
       "marca": "AXUS",
@@ -25398,6 +25470,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/LA1C-3101-22.png",
       "imagen_size": 56592,
+      "activo": true
+    },
+    {
+      "sku": "LA1A-1332-22",
+      "nombre": "LLANTA AXUS 120-80-17 LISA AX031 6PR TL PULSAR TUBULAR",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 34.75
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-1332-22.png",
+      "imagen_size": 118021,
       "activo": true
     },
     {
@@ -25491,6 +25581,42 @@
       "activo": true
     },
     {
+      "sku": "LA1A-2806-22",
+      "nombre": "LLANTA AXUS 275-18 DOBLE PROPOSITO AX923 6PR TL TUBULAR",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 34
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-2806-22.png",
+      "imagen_size": 112299,
+      "activo": true
+    },
+    {
+      "sku": "LA1A-0703-22",
+      "nombre": "LLANTA AXUS 275-18 LISA AX4418 REFORZADA",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 33.25
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-0703-22.png",
+      "imagen_size": 84066,
+      "activo": true
+    },
+    {
       "sku": "LA1A-0902-22",
       "nombre": "LLANTA AXUS 300-18 LISA AX1155 6PR TL TUBULAR",
       "marca": "AXUS",
@@ -25545,6 +25671,24 @@
       "activo": true
     },
     {
+      "sku": "LA1A-3705-22",
+      "nombre": "LLANTA AXUS 90-90-17 DOBLE PROPOSITO AX9184",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 36
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-3705-22.png",
+      "imagen_size": 96217,
+      "activo": true
+    },
+    {
       "sku": "LA1A-0905-22",
       "nombre": "LLANTA AXUS 90-90-17 LISA AX1155 56P TL",
       "marca": "AXUS",
@@ -25596,6 +25740,24 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/LA1A-0702-22.png",
       "imagen_size": 85845,
+      "activo": true
+    },
+    {
+      "sku": "LA1A-2812-22",
+      "nombre": "LLANTA AXUS 90-90-19 DOBLE PROPOSITO AX923 6PR TL TUBULAR",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 39
+      },
+      "stock_status": "low_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/LA1A-2812-22.png",
+      "imagen_size": 112745,
       "activo": true
     },
     {
@@ -26031,6 +26193,42 @@
       "activo": true
     },
     {
+      "sku": "1001107",
+      "nombre": "MANECILLA CLUTCH COMPLETA CGL TODO TERRENO YARA ASPID FIRE",
+      "marca": "MEK",
+      "categoria": "MISELANEA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 7
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1001107.jpg",
+      "imagen_size": 92510,
+      "activo": true
+    },
+    {
+      "sku": "1000846",
+      "nombre": "MANECILLA CLUTCH COMPLETA GN125 FIRE125-150 ASPID150",
+      "marca": "MEK",
+      "categoria": "MISELANEA",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 4.5
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1000846.png",
+      "imagen_size": 35060,
+      "activo": true
+    },
+    {
       "sku": "741540163304",
       "nombre": "MANECILLA CLUTCH COMPLETA LH CGL125/YARA 200 VINI (FL)",
       "marca": "VINI",
@@ -26100,24 +26298,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540163204.png",
       "imagen_size": 73719,
-      "activo": true
-    },
-    {
-      "sku": "741540188309",
-      "nombre": "MANECILLA FRENO DISCO DAKAR 200 BOMBAS METALICAS MOTO CHINA VINI",
-      "marca": "VINI",
-      "categoria": "MISELANEA",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 4.5
-      },
-      "stock_status": "in_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188309.png",
-      "imagen_size": 43974,
       "activo": true
     },
     {
@@ -26418,7 +26598,7 @@
       "precios": {
         "publico": 3
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -26508,7 +26688,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -26688,7 +26868,7 @@
       "precios": {
         "publico": 3
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -26856,24 +27036,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540185015.png",
       "imagen_size": 122477,
-      "activo": true
-    },
-    {
-      "sku": "741540189221",
-      "nombre": "MONOSHOCK DEFENDER 150  VINI (FL)",
-      "marca": "VINI",
-      "categoria": "SUSPENCION",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 119.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189221.png",
-      "imagen_size": 79798,
       "activo": true
     },
     {
@@ -27571,6 +27733,24 @@
         "publico": 7
       },
       "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "",
+      "imagen_size": 0,
+      "activo": true
+    },
+    {
+      "sku": "LB1A-0037-10",
+      "nombre": "NEUMATICO AXUS 400-8 MOTOTAXI",
+      "marca": "AXUS",
+      "categoria": "LLANTAS Y TUBOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 10
+      },
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -30630,7 +30810,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -33696,24 +33876,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540188769.png",
       "imagen_size": 115789,
-      "activo": true
-    },
-    {
-      "sku": "741540188760",
-      "nombre": "RETENEDOR 12X22X9",
-      "marca": "VINI",
-      "categoria": "RETENEDOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 3
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188760.png",
-      "imagen_size": 94934,
       "activo": true
     },
     {
@@ -37947,24 +38109,6 @@
       "activo": true
     },
     {
-      "sku": "1001519",
-      "nombre": "TAPON TANQUE TODO TERRENO",
-      "marca": "MEK",
-      "categoria": "REPUESTOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 11
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1001519.png",
-      "imagen_size": 55525,
-      "activo": true
-    },
-    {
       "sku": "1003204",
       "nombre": "TAPON TANQUE TODOTERRENO",
       "marca": "MEK",
@@ -39132,6 +39276,24 @@
       "disponibilidad": "inmediato",
       "imagen": "",
       "imagen_size": 0,
+      "activo": true
+    },
+    {
+      "sku": "1002418",
+      "nombre": "ZAPATA GN 125",
+      "marca": "MEK",
+      "categoria": "FRENOS",
+      "presentacion": "UNIDAD",
+      "empaque": "1*1",
+      "precios": {
+        "publico": 5.25
+      },
+      "stock_status": "in_stock",
+      "disponible": true,
+      "bodega_central": false,
+      "disponibilidad": "inmediato",
+      "imagen": "imagenes/1002418.jpg",
+      "imagen_size": 344174,
       "activo": true
     },
     {
@@ -94482,42 +94644,6 @@
       "disponibilidad": "a_pedido",
       "imagen": "imagenes/1001583.png",
       "imagen_size": 26772,
-      "activo": true
-    },
-    {
-      "sku": "1000846",
-      "nombre": "MANECILLA CLUTCH COMPLETA GN125 FIRE125/150 ASPID150",
-      "marca": "MEK",
-      "categoria": "CARROCERIA",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "imagenes/1000846.png",
-      "imagen_size": 35060,
-      "activo": true
-    },
-    {
-      "sku": "1001107",
-      "nombre": "MANECILLA CLUTCH COMPLETA TODO TERRENO YARA ASPID FIRE",
-      "marca": "MEK",
-      "categoria": "CARROCERIA",
-      "presentacion": "UND",
-      "empaque": "",
-      "precios": {
-        "publico": null
-      },
-      "stock_status": "out_of_stock",
-      "disponible": false,
-      "bodega_central": true,
-      "disponibilidad": "a_pedido",
-      "imagen": "imagenes/1001107.jpg",
-      "imagen_size": 92510,
       "activo": true
     },
     {
