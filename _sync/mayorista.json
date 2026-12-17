@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T21:37:50.019Z",
+  "generated_at": "2026-12-17T18:17:26.528Z",
   "note": "Precios mayoristas. Archivo INTERNO del sync. Servido SOLO por /api/catalogo/mayorista tras validar sesión. Bloqueado al público directo por functions/_sync/[[path]].js.",
-  "count": 2184,
+  "count": 2180,
   "precios": {
     "20705": {
       "taller": 16,
@@ -4095,10 +4095,6 @@
       "taller": 45,
       "distribuidor": 40
     },
-    "741540100458": {
-      "taller": 77.75,
-      "distribuidor": 66
-    },
     "741540100542": {
       "taller": 0,
       "distribuidor": 0
@@ -4150,10 +4146,6 @@
     "741540190267": {
       "taller": 81,
       "distribuidor": 68.75
-    },
-    "741540190570": {
-      "taller": 1.5,
-      "distribuidor": 1.25
     },
     "741540190102": {
       "taller": 115.25,
@@ -5082,10 +5074,6 @@
     "RE070250003": {
       "taller": 0.5,
       "distribuidor": 0.25
-    },
-    "741540188580": {
-      "taller": 10,
-      "distribuidor": 8.5
     },
     "RMGUI-FEL01-514-13": {
       "taller": 10,
@@ -8690,10 +8678,6 @@
     "741540188355": {
       "taller": 6,
       "distribuidor": 5.25
-    },
-    "741540188356": {
-      "taller": 4.75,
-      "distribuidor": 4.25
     },
     "741540100114": {
       "taller": 5,

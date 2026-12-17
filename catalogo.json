@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T21:37:50.008Z",
-  "count": 5675,
+  "generated_at": "2026-12-17T18:17:26.522Z",
+  "count": 5671,
   "productos": [
     {
       "sku": "104105",
@@ -8177,7 +8177,7 @@
     {
       "sku": "RO-511-SOLID",
       "nombre": "CASCO CERTIFICADO DOT 511",
-      "marca": "MOTUL",
+      "marca": "HRO",
       "categoria": "CASCOS",
       "presentacion": "UNIDAD",
       "empaque": "1*1",
@@ -8195,7 +8195,7 @@
     {
       "sku": "HRO-506-CH",
       "nombre": "CASCO CERTIFICADO HRO 506 CHAMPION",
-      "marca": "VINI",
+      "marca": "HRO",
       "categoria": "CASCOS",
       "presentacion": "UNIDAD",
       "empaque": "1*1",
@@ -8267,7 +8267,7 @@
     {
       "sku": "HRO-514-DV-EVO",
       "nombre": "CASCO CERTIFICADO HRO DOT 514",
-      "marca": "VINI",
+      "marca": "HRO",
       "categoria": "CASCOS",
       "presentacion": "UNIDAD",
       "empaque": "1*1",
@@ -12621,24 +12621,6 @@
       "activo": true
     },
     {
-      "sku": "741540100458",
-      "nombre": "CILINDRO COMPLETO XL200-FXR200 YARA-CADENILLA COLOR GRIS PIN15",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 94.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540100458.png",
-      "imagen_size": 83854,
-      "activo": true
-    },
-    {
       "sku": "741540100542",
       "nombre": "CILINDRO COMPLETO XLR125 VINI",
       "marca": "VINI",
@@ -12906,24 +12888,6 @@
       "disponibilidad": "inmediato",
       "imagen": "",
       "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "741540190570",
-      "nombre": "CONECTOR CUADRADO PARA CDI CG200",
-      "marca": "VINI",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 3
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540190570.png",
-      "imagen_size": 80593,
       "activo": true
     },
     {
@@ -16642,7 +16606,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 8.75
+        "publico": 10
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -18138,7 +18102,7 @@
       "precios": {
         "publico": 9
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -18306,24 +18270,6 @@
       "disponibilidad": "inmediato",
       "imagen": "",
       "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "741540188580",
-      "nombre": "GUIA CADENA  PULSAR 135-BOX 150 VINI (RC)",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 15
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188580.png",
-      "imagen_size": 69340,
       "activo": true
     },
     {
@@ -25282,7 +25228,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 28
+        "publico": 30
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -32502,7 +32448,7 @@
       "precios": {
         "publico": 11
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -38736,24 +38682,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540188355.png",
       "imagen_size": 64067,
-      "activo": true
-    },
-    {
-      "sku": "741540188356",
-      "nombre": "VALVULA GAS GY6 VINI",
-      "marca": "VINI",
-      "categoria": "MISELANEA",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 6
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188356.png",
-      "imagen_size": 99286,
       "activo": true
     },
     {
