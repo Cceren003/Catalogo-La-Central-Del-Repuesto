@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T00:22:19.122Z",
-  "count": 5671,
+  "generated_at": "2026-12-18T18:01:51.001Z",
+  "count": 5666,
   "productos": [
     {
       "sku": "104105",
@@ -84,7 +84,7 @@
       "precios": {
         "publico": 17
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -6444,24 +6444,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540188631.png",
       "imagen_size": 53753,
-      "activo": true
-    },
-    {
-      "sku": "741540188486",
-      "nombre": "CADENA TIEMPO HUNK-XR150L (47L PASO 3X2)",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 14
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188486.png",
-      "imagen_size": 86589,
       "activo": true
     },
     {
@@ -16752,7 +16734,7 @@
       "precios": {
         "publico": 7
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -18552,7 +18534,7 @@
       "precios": {
         "publico": 13.5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -21819,24 +21801,6 @@
       "activo": true
     },
     {
-      "sku": "CK019",
-      "nombre": "KIT DE CILINDRO COMPLETO  GL 150, MOTOR 157FMJ, 149CC, CADENILLA, PIN 14, GRIS",
-      "marca": "NRP",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 70
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/CK019.jpg",
-      "imagen_size": 11192,
-      "activo": true
-    },
-    {
       "sku": "CK045",
       "nombre": "KIT DE CILINDRO COMPLETO  NAVI 110, DIO 110",
       "marca": "NRP",
@@ -22572,24 +22536,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1003577.png",
       "imagen_size": 45949,
-      "activo": true
-    },
-    {
-      "sku": "741540189740",
-      "nombre": "KIT EMPAQUE INVICTA-HUNK 150-200 XR150-DAYUN150-29 VINI (FL)",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 15
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189740.png",
-      "imagen_size": 97808,
       "activo": true
     },
     {
@@ -24969,24 +24915,6 @@
       "activo": true
     },
     {
-      "sku": "741540188206",
-      "nombre": "KIT VALVULA XR150L / DAYUN-SHADOW-HUNK (150)",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 15
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188206.png",
-      "imagen_size": 44689,
-      "activo": true
-    },
-    {
       "sku": "741540190265",
       "nombre": "KIT VALVULA XR190L VINI",
       "marca": "VINI",
@@ -27270,24 +27198,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189902.png",
       "imagen_size": 92331,
-      "activo": true
-    },
-    {
-      "sku": "SM005",
-      "nombre": "MOTOR ARRANQUE DAWN 150-ECO 150-HUNK 150-HUNK 160R-190R-HUNK 200-SHADOW 150",
-      "marca": "NRP",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 34.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/SM005.jpg",
-      "imagen_size": 6976,
       "activo": true
     },
     {
