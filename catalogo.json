@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:30:57.263Z",
-  "count": 5661,
+  "generated_at": "2026-12-19T23:48:42.737Z",
+  "count": 5660,
   "productos": [
     {
       "sku": "104105",
@@ -7992,24 +7992,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/CRB014.jpg",
       "imagen_size": 10151,
-      "activo": true
-    },
-    {
-      "sku": "1002590",
-      "nombre": "CARBURADOR GY6 150 SCOOTER",
-      "marca": "MEK",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 49.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1002590.png",
-      "imagen_size": 39414,
       "activo": true
     },
     {
