@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T18:01:51.001Z",
-  "count": 5666,
+  "generated_at": "2026-12-19T00:13:47.074Z",
+  "count": 5665,
   "productos": [
     {
       "sku": "104105",
@@ -21132,24 +21132,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1000762.jpg",
       "imagen_size": 264554,
-      "activo": true
-    },
-    {
-      "sku": "CK011",
-      "nombre": "KIT CILINDRO COMPLETO DAWN 150 / ECO 150 / HUNK 150 / DAYUN 150 CB 150 INVICTA, CADENILLA PIN 14",
-      "marca": "NRP",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 75.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/CK011.jpg",
-      "imagen_size": 11159,
       "activo": true
     },
     {
