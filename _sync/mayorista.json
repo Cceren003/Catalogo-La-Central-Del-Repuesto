@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T00:19:43.659Z",
+  "generated_at": "2026-12-21T21:37:12.185Z",
   "note": "Precios mayoristas. Archivo INTERNO del sync. Servido SOLO por /api/catalogo/mayorista tras validar sesión. Bloqueado al público directo por functions/_sync/[[path]].js.",
-  "count": 2169,
+  "count": 2168,
   "precios": {
     "1300": {
       "taller": 15,
@@ -5843,10 +5843,6 @@
       "taller": 9.5,
       "distribuidor": 8
     },
-    "RM004000008": {
-      "taller": 11.75,
-      "distribuidor": 10
-    },
     "RM004000000": {
       "taller": 14.5,
       "distribuidor": 12
@@ -6824,8 +6820,8 @@
       "distribuidor": 2.75
     },
     "P10052": {
-      "taller": 3,
-      "distribuidor": 2.75
+      "taller": 3.5,
+      "distribuidor": 3
     },
     "741540188990": {
       "taller": 3.5,
