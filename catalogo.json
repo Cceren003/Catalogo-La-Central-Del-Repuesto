@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T21:37:12.178Z",
-  "count": 5659,
+  "generated_at": "2026-12-22T19:52:22.782Z",
+  "count": 5653,
   "productos": [
     {
       "sku": "104105",
@@ -30,7 +30,7 @@
       "precios": {
         "publico": 12
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -1965,42 +1965,6 @@
       "activo": true
     },
     {
-      "sku": "TSLB6.5L-BS",
-      "nombre": "BATERIA DE GEL LB6.5L-BS TECNOSTAR",
-      "marca": "TECNOSTAR",
-      "categoria": "BATERIAS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 28
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "TSYTX4L-BS",
-      "nombre": "BATERIA DE GEL YTX4L-BS TECNOSTAR",
-      "marca": "TECNOSTAR",
-      "categoria": "BATERIAS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 23
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "TSYTX5L-BS",
       "nombre": "BATERIA DE GEL YTX5L-BS TECNOSTAR",
       "marca": "TECNOSTAR",
@@ -2190,7 +2154,7 @@
       "precios": {
         "publico": 28
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -12286,7 +12250,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 96
+        "publico": 120
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -12676,7 +12640,7 @@
     },
     {
       "sku": "741540189519",
-      "nombre": "CILINDRO COMPLETO YAMAHA XTZ150 SZ",
+      "nombre": "CILINDRO COMPLETO YAMAHA XTZ150 SZ FZ2.0 GRIS VINI",
       "marca": "VINI",
       "categoria": "MOTOR",
       "presentacion": "UNIDAD",
@@ -19317,24 +19281,6 @@
       "activo": true
     },
     {
-      "sku": "741540189811",
-      "nombre": "HERRAMIENTA VINI AJUSTE TUERCA",
-      "marca": "VINI",
-      "categoria": "HERRAMIENTA",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 10
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "741540190926",
       "nombre": "HERRAMIENTA VINI BROCA DESBASTE A1020M06 (60MM)",
       "marca": "VINI",
@@ -22314,7 +22260,7 @@
       "precios": {
         "publico": 15
       },
-      "stock_status": "low_stock",
+      "stock_status": "in_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -23484,7 +23430,7 @@
       "precios": {
         "publico": 8
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -25113,24 +25059,6 @@
       "activo": true
     },
     {
-      "sku": "LA1C-3401-22",
-      "nombre": "LLANTA AXUS 100-90-10 NAVI AX2238 6PR TUBULAR",
-      "marca": "AXUS",
-      "categoria": "LLANTAS Y TUBOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 30
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "LA1A-4101-22",
       "nombre": "LLANTA AXUS 100-90-17 LISA AX6171",
       "marca": "AXUS",
@@ -25146,24 +25074,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/LA1A-4101-22.png",
       "imagen_size": 86440,
-      "activo": true
-    },
-    {
-      "sku": "LA1A-1201-22",
-      "nombre": "LLANTA AXUS 100-90-18 LISA AX827 6PR TL TUBULAR",
-      "marca": "AXUS",
-      "categoria": "LLANTAS Y TUBOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 43
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/LA1A-1201-22.png",
-      "imagen_size": 107873,
       "activo": true
     },
     {
@@ -38052,24 +37962,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540188220.png",
       "imagen_size": 69856,
-      "activo": true
-    },
-    {
-      "sku": "RMTEN-140750033",
-      "nombre": "TENSOR AUTOMATICO NEW R1-200",
-      "marca": "KATANA",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 13
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
       "activo": true
     },
     {

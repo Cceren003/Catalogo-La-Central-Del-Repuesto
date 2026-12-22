@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T21:37:12.185Z",
+  "generated_at": "2026-12-22T19:52:22.788Z",
   "note": "Precios mayoristas. Archivo INTERNO del sync. Servido SOLO por /api/catalogo/mayorista tras validar sesión. Bloqueado al público directo por functions/_sync/[[path]].js.",
-  "count": 2168,
+  "count": 2162,
   "precios": {
     "1300": {
       "taller": 15,
@@ -2099,14 +2099,6 @@
       "taller": 26,
       "distribuidor": 24
     },
-    "TSLB6.5L-BS": {
-      "taller": 19,
-      "distribuidor": 18
-    },
-    "TSYTX4L-BS": {
-      "taller": 15,
-      "distribuidor": 14
-    },
     "TSYTX5L-BS": {
       "taller": 18,
       "distribuidor": 16
@@ -4020,8 +4012,8 @@
       "distribuidor": 105.25
     },
     "741540188951": {
-      "taller": 78.75,
-      "distribuidor": 67
+      "taller": 93,
+      "distribuidor": 79
     },
     "741540189475": {
       "taller": 112,
@@ -5299,10 +5291,6 @@
       "taller": 8,
       "distribuidor": 6.75
     },
-    "741540189811": {
-      "taller": 8,
-      "distribuidor": 6
-    },
     "741540190926": {
       "taller": 12.5,
       "distribuidor": 10.5
@@ -6311,17 +6299,9 @@
       "taller": 37.25,
       "distribuidor": 34.75
     },
-    "LA1C-3401-22": {
-      "taller": 23,
-      "distribuidor": 21
-    },
     "LA1A-4101-22": {
       "taller": 39,
       "distribuidor": 36.5
-    },
-    "LA1A-1201-22": {
-      "taller": 32,
-      "distribuidor": 30
     },
     "LA1A-3502-22": {
       "taller": 32,
@@ -8554,10 +8534,6 @@
     "741540188220": {
       "taller": 12,
       "distribuidor": 10.5
-    },
-    "RMTEN-140750033": {
-      "taller": 10.75,
-      "distribuidor": 9
     },
     "741540190443": {
       "taller": 9,
