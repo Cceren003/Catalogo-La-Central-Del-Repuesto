@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T01:11:58.506Z",
-  "count": 5650,
+  "generated_at": "2026-12-23T19:31:14.338Z",
+  "count": 5641,
   "productos": [
     {
       "sku": "104105",
@@ -1929,24 +1929,6 @@
       "activo": true
     },
     {
-      "sku": "TS12N7-3B",
-      "nombre": "BATERIA DE GEL 12N7-3B TECNOSTAR POLOS INVERTIDOS",
-      "marca": "MOTUL",
-      "categoria": "BATERIAS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "TS12N9-4B-1",
       "nombre": "BATERIA DE GEL 12N9-4B-1 TECNOSTAR",
       "marca": "TECNOSTAR",
@@ -1955,24 +1937,6 @@
       "empaque": "1*1",
       "precios": {
         "publico": 33
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "TSYTX5L-BS",
-      "nombre": "BATERIA DE GEL YTX5L-BS TECNOSTAR",
-      "marca": "TECNOSTAR",
-      "categoria": "BATERIAS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 26
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -2046,7 +2010,7 @@
       "precios": {
         "publico": 30
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -2154,7 +2118,7 @@
       "precios": {
         "publico": 28
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -2458,7 +2422,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 11.5
+        "publico": 15
       },
       "stock_status": "low_stock",
       "disponible": true,
@@ -8076,7 +8040,7 @@
       "precios": {
         "publico": 26
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -8112,7 +8076,7 @@
       "precios": {
         "publico": 28
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -10884,7 +10848,7 @@
       "precios": {
         "publico": 8
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -13734,24 +13698,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540189206.png",
       "imagen_size": 111332,
-      "activo": true
-    },
-    {
-      "sku": "741540189215",
-      "nombre": "DISCO FRENO AK TTR200 FXR150 TRASERO VINI(FL)",
-      "marca": "VINI",
-      "categoria": "FRENOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 28
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189215.png",
-      "imagen_size": 111006,
       "activo": true
     },
     {
@@ -23304,7 +23250,7 @@
       "precios": {
         "publico": 3.5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -25185,24 +25131,6 @@
       "activo": true
     },
     {
-      "sku": "LA1A-3507-22",
-      "nombre": "LLANTA AXUS 130-70-17 LISA AX30 66S TL DEPORTIVAS",
-      "marca": "AXUS",
-      "categoria": "LLANTAS Y TUBOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 47
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/LA1A-3507-22.png",
-      "imagen_size": 76331,
-      "activo": true
-    },
-    {
       "sku": "LA1A-3801-22",
       "nombre": "LLANTA AXUS 140-70-14 LISA DEPORTIVA AX9440",
       "marca": "AXUS",
@@ -26643,24 +26571,6 @@
       "activo": true
     },
     {
-      "sku": "1005961",
-      "nombre": "MONOSHOCK AKT TT200R",
-      "marca": "MEK",
-      "categoria": "SUSPENCION",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 46.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1005961.png",
-      "imagen_size": 15174,
-      "activo": true
-    },
-    {
       "sku": "741540189682",
       "nombre": "MONOSHOCK CRF230 VINI",
       "marca": "VINI",
@@ -26985,24 +26895,6 @@
       "activo": true
     },
     {
-      "sku": "741540190256",
-      "nombre": "MOTOR ARRANQUE FZ 2.00",
-      "marca": "MOTUL",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 36.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540190256.png",
-      "imagen_size": 113680,
-      "activo": true
-    },
-    {
       "sku": "SM023",
       "nombre": "MOTOR ARRANQUE FZ16 / FZ3.0-2.0 / SZ150D VOLT",
       "marca": "NRP",
@@ -27054,42 +26946,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/1004302.png",
       "imagen_size": 54744,
-      "activo": true
-    },
-    {
-      "sku": "741540100412",
-      "nombre": "MOTOR ARRANQUE GN125H",
-      "marca": "VINI",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 37.25
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540100412.png",
-      "imagen_size": 71797,
-      "activo": true
-    },
-    {
-      "sku": "741540100242",
-      "nombre": "MOTOR ARRANQUE GY200/CG200/AK200SM-11 DIENTES",
-      "marca": "VINI",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 47
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540100242.png",
-      "imagen_size": 115680,
       "activo": true
     },
     {
@@ -27354,7 +27210,7 @@
       "precios": {
         "publico": 6
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -29667,24 +29523,6 @@
       "activo": true
     },
     {
-      "sku": "FS003",
-      "nombre": "PIÑON 13T HUNK 160-190R / HUNK200 / XL200 / CR4 250",
-      "marca": "NRP",
-      "categoria": "PIÑONES",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 4.75
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "FS002",
       "nombre": "PIÑON 13T XR 250 TORNADO 520H",
       "marca": "NRP",
@@ -30988,7 +30826,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 26.25
+        "publico": 35
       },
       "stock_status": "in_stock",
       "disponible": true,
@@ -32122,7 +31960,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 6
+        "publico": 14
       },
       "stock_status": "in_stock",
       "disponible": true,
@@ -32158,7 +31996,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 12
+        "publico": 15
       },
       "stock_status": "in_stock",
       "disponible": true,
