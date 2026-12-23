@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T19:52:22.782Z",
-  "count": 5653,
+  "generated_at": "2026-12-23T01:11:58.506Z",
+  "count": 5650,
   "productos": [
     {
       "sku": "104105",
@@ -11019,24 +11019,6 @@
       "activo": true
     },
     {
-      "sku": "741540189905",
-      "nombre": "CDI CRUX110REV",
-      "marca": "VINI",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 31
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540189905.png",
-      "imagen_size": 67718,
-      "activo": true
-    },
-    {
       "sku": "1002727",
       "nombre": "CDI CUADRADO CG125 UNIVERSAL MOTOS",
       "marca": "MEK",
@@ -12240,24 +12222,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540190804.png",
       "imagen_size": 119853,
-      "activo": true
-    },
-    {
-      "sku": "741540188951",
-      "nombre": "CILINDRO COMPLETO GIXXER 150",
-      "marca": "VINI",
-      "categoria": "MOTOR",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 120
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/741540188951.png",
-      "imagen_size": 125084,
       "activo": true
     },
     {
@@ -34902,24 +34866,6 @@
       "disponibilidad": "inmediato",
       "imagen": "imagenes/741540100785.png",
       "imagen_size": 54190,
-      "activo": true
-    },
-    {
-      "sku": "1002811",
-      "nombre": "SELENOIDE TODAS LAS MOTOS CHINAS NAGA200 2018 CR1 GXT200",
-      "marca": "MEK",
-      "categoria": "ELECTRICOS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "imagenes/1002811.png",
-      "imagen_size": 28063,
       "activo": true
     },
     {
