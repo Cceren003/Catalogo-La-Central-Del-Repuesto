@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T19:31:14.338Z",
-  "count": 5641,
+  "generated_at": "2026-12-24T01:17:45.791Z",
+  "count": 5639,
   "productos": [
     {
       "sku": "104105",
@@ -1434,7 +1434,7 @@
       "precios": {
         "publico": 4
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -1991,42 +1991,6 @@
       "empaque": "1*1",
       "precios": {
         "publico": 17.5
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "1311",
-      "nombre": "BATERIA MEGASTART 12N7-4A GEL",
-      "marca": "MEGASTART",
-      "categoria": "BATERIAS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 30
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
-      "sku": "1313",
-      "nombre": "BATERIA MEGASTART 12N7A-3A GEL",
-      "marca": "MEGASTART",
-      "categoria": "BATERIAS",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 30
       },
       "stock_status": "low_stock",
       "disponible": true,
