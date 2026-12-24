@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T01:17:45.791Z",
-  "count": 5639,
+  "generated_at": "2026-12-24T19:28:45.307Z",
+  "count": 5638,
   "productos": [
     {
       "sku": "104105",
@@ -21,24 +21,6 @@
       "activo": true
     },
     {
-      "sku": "LM120103",
-      "nombre": "ACEITE MOTUL 10W40 5100 4T SEMI SINTETICO",
-      "marca": "MOTUL",
-      "categoria": "ACEITES",
-      "presentacion": "UNIDAD",
-      "empaque": "1*1",
-      "precios": {
-        "publico": 12
-      },
-      "stock_status": "low_stock",
-      "disponible": true,
-      "bodega_central": false,
-      "disponibilidad": "inmediato",
-      "imagen": "",
-      "imagen_size": 0,
-      "activo": true
-    },
-    {
       "sku": "LM120101",
       "nombre": "ACEITE MOTUL 20W50 MINERAL 3000",
       "marca": "MOTUL",
@@ -48,7 +30,7 @@
       "precios": {
         "publico": 9
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -1416,7 +1398,7 @@
       "precios": {
         "publico": 5
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -4152,7 +4134,7 @@
       "precios": {
         "publico": 6
       },
-      "stock_status": "in_stock",
+      "stock_status": "low_stock",
       "disponible": true,
       "bodega_central": false,
       "disponibilidad": "inmediato",
@@ -8848,7 +8830,7 @@
       "presentacion": "UNIDAD",
       "empaque": "1*1",
       "precios": {
-        "publico": 6.25
+        "publico": 15
       },
       "stock_status": "low_stock",
       "disponible": true,
